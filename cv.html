@@ -6,7 +6,7 @@ body{font-size:9.8pt;line-height:1.44;max-width:180mm;margin:auto}
 @media screen{body{padding:24px 16px}}
 .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;border-bottom:3pt solid var(--blue);padding-bottom:9px}
 h1{font-size:34pt;line-height:.9;color:var(--blue)}.t{font-weight:600;font-size:12pt;margin-top:6px}
-.c{font-size:9pt;line-height:1.5}.c .w{font-weight:700;font-size:10.5pt;color:var(--blue)}a{text-decoration:none}.c .w a{text-decoration:underline;text-underline-offset:2px}
+.c{font-size:9pt;line-height:1.5}.c .w{font-weight:700;font-size:10.5pt;color:var(--blue)}a{text-decoration:none}.li{width:9.5pt;height:9.5pt;vertical-align:-1.6pt;margin-right:3pt}.c .w a{text-decoration:underline;text-underline-offset:2px}
 h2{font-weight:700;font-size:15pt;line-height:1;color:var(--blue);margin:13px 0 5px;break-after:avoid}
 .i{break-inside:avoid;margin-bottom:6.5px}.r{display:flex;justify-content:space-between;gap:14px}.r span,.k{color:var(--soft)}.r span{white-space:nowrap}
 li{padding-left:12px}li::before{height:1.3px;width:6px}
@@ -15,7 +15,7 @@ li{padding-left:12px}li::before{height:1.3px;width:6px}
 const row=(a,b,d)=>`<div class="r"><div><b>${esc(a)}</b>, ${esc(b)}</div><span>${esc(d)}</span></div>`;
 document.title=P.name+' CV';
 document.getElementById('m').innerHTML=`<div class="top"><div><h1>${esc(P.name)}</h1><p class="t">${esc(P.title)}</p></div>
-<div class="c">${P.website?`<p class="w">Portfolio: <a href="${esc(P.website)}">${esc(bare(P.website))}</a></p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p><p>${P.phone?`<a href="tel:${esc(P.phone.replace(/[^+\d]/g,''))}">${esc(P.phone)}</a> | `:''}${esc(P.location)}</p></div></div>
+<div class="c">${P.website?`<p class="w">Portfolio: <a href="${esc(P.website)}">${esc(bare(P.website))}</a></p>`:''}<p><a href="${esc(P.linkedin)}">${linkedin()}${esc(bare(P.linkedin))}</a></p><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p><p>${P.phone?`<a href="tel:${esc(P.phone.replace(/[^+\d]/g,''))}">${esc(P.phone)}</a> | `:''}${esc(P.location)}</p></div></div>
 <h2>Summary</h2><p>${esc(P.summary)} ${esc(P.availability)}.</p>
 <h2>Education</h2>${each(C.education,e=>row(e.title,e.org,e.date))}
 <h2>Experience</h2>${each(C.experience,e=>`<div class="i">${row(e.role,e.org+', '+e.place,e.date)}${list(e.points)}</div>`)}
