@@ -555,9 +555,7 @@ window.CONTENT = {
       "title": "B.Sc. Mechanical Design and Production Engineering",
       "org": "Cairo University, Faculty of Engineering",
       "date": "Class of 2027",
-      "logo": "assets/img/logo-cairo.png",
-      "color": "#1f7a3d",
-      "logoCard": "yes"
+      "logo": "assets/img/logo-cairo.png"
     }
   ],
   "skills": [
