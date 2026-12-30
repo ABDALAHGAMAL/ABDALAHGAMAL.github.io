@@ -1,0 +1,13 @@
+HOW TO UPDATE YOUR WEBSITE, CV AND PORTFOLIO
+
+1. Double-click edit.html (use Edge or Chrome). Change any text. Press "Save content.js"
+   and save it over the old content.js in this folder.
+2. To see the result, double-click index.html.
+3. To refresh both PDFs on this computer, double-click "Update PDFs.bat". They appear in the pdf folder.
+4. To update the online website, open your repository on github.com, choose Add file > Upload files,
+   drop in the new content.js (and any new photos into assets/img) and press Commit changes.
+   The website changes in about a minute and the online PDFs rebuild themselves.
+
+New photo: copy it into assets/img, then type its path in edit.html, for example assets/img/my-photo.jpg
+
+Everything on the website is public. Never put your ID, passport, home address or grades in these files.

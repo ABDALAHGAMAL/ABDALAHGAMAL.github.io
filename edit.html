@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Edit my website</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/base.css"><style>
+body{font-size:16px}header{position:sticky;top:0;z-index:2;background:var(--blue);color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}header h1{font-size:20px;margin-right:auto}
+main{max-width:900px;margin:auto;padding:20px 16px 80px}details{border:1px solid var(--line);border-radius:4px;margin:10px 0;background:#fff}summary{cursor:pointer;padding:13px 14px;font-weight:650}details>div{padding:0 14px 14px}
+label{display:block;margin:10px 0;font-weight:600;font-size:15px}textarea{display:block;width:100%;margin-top:4px;font:16px/1.45 "Instrument Sans",sans-serif;padding:9px 11px;border:1.5px solid #8b8fa8;border-radius:4px;field-sizing:content;min-height:44px;resize:vertical}
+button{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:4px;border:1.5px solid #8b8fa8;background:#fff;color:var(--ink);cursor:pointer}header button{background:var(--hot);border-color:var(--hot);padding:0 22px}
+.b{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#msg{flex-basis:100%}#msg:empty{display:none}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+</style></head><body>
+<header><h1>Edit my website</h1><button id="save" type="button">Save content.js</button><div id="msg" role="status"></div></header>
+<main><p>Change any text below, then press Save and replace the old <b>content.js</b> with the new one. The website, CV and portfolio all read from it. To use a new photo, put it in <b>assets/img</b> and type its path.</p><div id="f"></div></main>
+<script src="content.js"></script><script>{
+let D=structuredClone(window.CONTENT),dirty=false;const open=new Set();
+const nice=k=>String(k).replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
+const el=(t,o={},...k)=>{const e=Object.assign(document.createElement(t),o);e.append(...k);return e};
+const blank=v=>Array.isArray(v)?[]:v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,blank(x)])):'';
+const field=(o,k,name)=>{const t=el('textarea',{value:o[k],rows:1});t.oninput=()=>{o[k]=t.value;dirty=true};return el('label',{},name,t)};
+const box=(title,path,body)=>{const d=el('details',{open:open.has(path)},el('summary',{textContent:title}),el('div',{},...body));d.ontoggle=()=>d.open?open.add(path):open.delete(path);return d};
+const tools=(a,i,draw)=>{const mv=n=>()=>{const[x]=a.splice(i,1);a.splice(n,0,x);dirty=true;draw()};const r=el('div',{className:'b'});
+ if(i>0)r.append(el('button',{type:'button',textContent:'Move up',onclick:mv(i-1)}));if(i<a.length-1)r.append(el('button',{type:'button',textContent:'Move down',onclick:mv(i+1)}));
+ r.append(el('button',{type:'button',textContent:'Remove',onclick:()=>{a.splice(i,1);dirty=true;draw()}}));return r};
+const samples={work:'',points:'',tags:'',images:'',items:''};
+const view=(o,k,path)=>{const v=o[k];if(typeof v==='string')return field(o,k,nice(k));
+ if(Array.isArray(v)){const objs=v.length?typeof v[0]==='object':!(k in samples);
+  const kids=v.map((x,i)=>objs?box(x.title||x.role||x.group||x.value||'New item',path+'/'+i,[...Object.keys(x).map(n=>view(x,n,path+'/'+i+'/'+n)),tools(v,i,draw)]):el('div',{},field(v,i,nice(k)+' '+(i+1)),tools(v,i,draw)));
+  const src=objs?(v[0]||(window.CONTENT[k]||[])[0]):'';
+  kids.push(el('div',{className:'b'},el('button',{type:'button',textContent:'Add',onclick:()=>{v.push(objs?blank(src):'');dirty=true;draw()}})));return box(nice(k),path,kids)}
+ return box(nice(k),path,Object.keys(v).map(n=>view(v,n,path+'/'+n)))};
+const draw=()=>{const y=scrollY;document.getElementById('f').replaceChildren(...Object.keys(D).map(k=>view(D,k,k)));scrollTo(0,y)};
+draw();
+document.getElementById('save').onclick=async()=>{const m=document.getElementById('msg');
+ const s='/* ALL the text of the website, the CV and the portfolio lives in this one file.\n   Easiest way to change it: open edit.html, change what you want, press Save.\n   Everything here is public. Never add ID, passport, home address or grades. */\nwindow.CONTENT = '+JSON.stringify(D,null,2)+';\n';
+ try{if(window.showSaveFilePicker){const h=await showSaveFilePicker({suggestedName:'content.js',types:[{description:'Website content',accept:{'text/javascript':['.js']}}]});const w=await h.createWritable();await w.write(s);await w.close()}
+  else{const a=el('a',{href:URL.createObjectURL(new Blob([s])),download:'content.js'});a.click()}
+  dirty=false;m.textContent='Saved. Make sure it replaced the old content.js, then run "Update PDFs" or upload it to GitHub.'}
+ catch(e){m.textContent=e.name==='AbortError'?'Not saved yet.':'Could not save: '+e.message}};
+addEventListener('beforeunload',e=>{if(dirty)e.preventDefault()});
+}</script></body></html>
