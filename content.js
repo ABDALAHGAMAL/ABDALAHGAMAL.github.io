@@ -5,7 +5,8 @@ window.CONTENT = {
   "profile": {
     "name": "Abdullah Gamal Elgebaly",
     "title": "Mechanical design and production engineer",
-    "intro": "I work on factory floors and in CAD: finding where a process loses time, money or quality, then designing the fix.",
+    "school": "Cairo University, class of 2027",
+    "intro": "I find where a factory loses time, money or quality, then design the fix, on the shop floor and in CAD.",
     "availability": "Open to full-time roles and internships from February 2027",
     "location": "Giza, Egypt",
     "email": "abdalah.gamal.elgebaly@gmail.com",
@@ -15,39 +16,93 @@ window.CONTENT = {
     "heroPhoto": "assets/img/hero.jpg",
     "heroCaption": "Lusail International Circuit, Shell Eco-marathon Qatar 2025",
     "portrait": "assets/img/portrait.jpg",
-    "summary": "Senior Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, manufacturing, supply chain and maintenance at MOHM Office Furniture, Breadfast, Enppi, Union Powder Coatings and Renault. Led a 10-member improvement team across four factories and headed mechanical R&D for the Cairo University Eco-Racing Team, which placed 4th in its Shell Eco-marathon Qatar 2026 category."
+    "summary": "Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, quality, supply chain and maintenance. Led a 10-member team through 150+ process analyses across four MOHM factories and presented the results to the CEO. Headed mechanical R&D for the Cairo University Eco-Racing Team, 4th in its category at Shell Eco-marathon Qatar 2026. Strong in Lean, PFMEA, SolidWorks and production simulation."
   },
   "figures": [
-    { "value": "4th", "label": "place in Urban Concept (combustion) at Shell Eco-marathon Qatar 2026, at 95.48 km/l" },
-    { "value": "150+", "label": "processes analysed across four MOHM factories, leading a team of 10" },
-    { "value": "99.9%", "label": "expected fill rate in our P&G case plan, tested on 4,000 demand scenarios" },
-    { "value": "72%", "label": "lower manufacturing cost for our gear test rig than fully outsourced CNC" }
+    {
+      "value": "4th",
+      "label": "place in Urban Concept (combustion) at Shell Eco-marathon Qatar 2026, at 95.48 km/l"
+    },
+    {
+      "value": "150+",
+      "label": "processes analysed across four MOHM factories, leading a team of 10"
+    },
+    {
+      "value": "99.9%",
+      "label": "expected fill rate in our P&G case plan, tested on 4,000 demand scenarios"
+    },
+    {
+      "value": "72%",
+      "label": "lower manufacturing cost for our gear test rig than fully outsourced CNC"
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Continuous improvement",
+      "proof": "Led 10 people through 150+ process analyses in four furniture factories. Redesigned a powder coating plant layout for 30% higher productivity.",
+      "tag": "Continuous improvement"
+    },
+    {
+      "title": "Quality engineering",
+      "proof": "Wrote PFMEAs, control plans, quality gates and CAPA for four high-runner products, and costed 50+ precision measuring devices.",
+      "tag": "Quality"
+    },
+    {
+      "title": "Production planning",
+      "proof": "Planned plants for 150,000 and 310,000 units a year, from routing and takt time to the final layout.",
+      "tag": "Production planning"
+    },
+    {
+      "title": "Supply chain",
+      "proof": "Built a 12-month plan with a 99.9% expected fill rate for a P&G case. Set reorder points at Breadfast for a projected 15% fewer stockouts.",
+      "tag": "Supply chain"
+    },
+    {
+      "title": "Mechanical design",
+      "proof": "Co-engineered a carbon-fibre race car body and chassis, plus hoists, a screw jack and a trommel screen, in SolidWorks and Ansys.",
+      "tag": "Mechanical design"
+    }
   ],
   "projects": [
     {
       "title": "Improving four furniture factories at once",
+      "cvTitle": "",
       "org": "MOHM Office Furniture",
       "date": "Jul 2026 – Sep 2026",
       "role": "Team leader, 10 members",
-      "tags": ["Continuous improvement", "Quality"],
-      "problem": "Cut defects and production time on four high-runner products made across sheet metal, tube, wood and upholstery factories.",
+      "tools": "PFMEA, control plans, RCA, CAPA, process flow diagrams",
+      "tags": [
+        "Continuous improvement",
+        "Quality"
+      ],
+      "problem": "The brief was to cut defects and production time on four high-runner products, made across sheet metal, tube, wood and upholstery factories.",
       "work": [
         "Analysed 150+ processes and mapped them in process flow diagrams, PFMEAs and quality control plans.",
         "Ran physical experiments and root cause analysis, then set up new quality gates and a CAPA framework.",
         "Researched the market and costed 50+ precision measuring devices to upgrade inspection."
       ],
-      "result": "Presented the outcomes to the CEO, then continued part-time on 5S racks, assembly manuals and layouts.",
-      "images": ["assets/img/mohm-team.jpg"],
+      "result": "Presented the outcomes to the CEO and was kept on part-time to build 5S racks, assembly manuals and layouts.",
+      "stat": "50+",
+      "statLabel": "precision measuring devices researched and costed for quality inspection",
+      "images": [
+        "assets/img/mohm-team.jpg"
+      ],
       "caption": "Closing presentation with the CEO and the team",
       "focus": "14% 50%",
-      "fit": "cover"
+      "fit": "cover",
+      "thumbs": "cover"
     },
     {
       "title": "Racing on as little fuel as possible",
+      "cvTitle": "",
       "org": "Cairo University Eco-Racing Team",
       "date": "Sep 2024 – Apr 2026",
       "role": "Mechanical R&D head, earlier body and chassis",
-      "tags": ["Mechanical design", "Leadership"],
+      "tools": "SolidWorks, Ansys (FEA, ACP, CFD), 5S",
+      "tags": [
+        "Mechanical design",
+        "Leadership"
+      ],
       "problem": "Shell Eco-marathon rewards the car that travels furthest on the least energy, so every gram and every joint matters.",
       "work": [
         "Co-engineered a full carbon-fibre body and chassis in SolidWorks and Ansys (FEA, ACP, CFD).",
@@ -55,16 +110,29 @@ window.CONTENT = {
         "Led the 12-member Technical Innovation Award entry in 2025 and ran workshop safety and 5S."
       ],
       "result": "4th in Urban Concept Internal Combustion Engine at Qatar 2026 with 95.48 km/l, and Best Mechanical Team after four months.",
-      "images": ["assets/img/eco-team-2026.jpg", "assets/img/cad-urban.jpg", "assets/img/eco-workshop.jpg"],
-      "caption": "Technical inspection passed, Qatar 2026. Below: Urban car CAD, and pit work in 2025",
-      "fit": "cover"
+      "stat": "",
+      "statLabel": "",
+      "images": [
+        "assets/img/eco-cars.jpg",
+        "assets/img/cad-urban.jpg",
+        "assets/img/eco-team-2026.jpg"
+      ],
+      "caption": "With both cars in Qatar, 2025. Below: Urban car CAD, and the team passing technical inspection in 2026",
+      "fit": "cover",
+      "thumbs": "cover",
+      "focus": "50% 60%"
     },
     {
       "title": "A factory for a cooling laptop stand",
+      "cvTitle": "Laptop stand product and production plant design",
       "org": "Production systems design, Cairo University",
       "date": "Fall 2026",
       "role": "Team leader, 5 members",
-      "tags": ["Production planning", "Mechanical design"],
+      "tools": "SolidWorks, CRAFT, MCRAFT, MULTIPLE, capacity planning",
+      "tags": [
+        "Production planning",
+        "Mechanical design"
+      ],
       "problem": "Design a new product and the plant that makes 150,000 of them a year, inside an existing 400 m² building.",
       "work": [
         "Designed the FCS-360 stand: 360° swivel, two fans, sized for 15.6-inch laptops, with 12 SolidWorks drawing sheets.",
@@ -72,147 +140,356 @@ window.CONTENT = {
         "Compared layouts from CRAFT, MCRAFT, MULTIPLE and graph-based methods, then built the final one in 3D."
       ],
       "result": "The plant fits with no new construction and needs 19% less material-handling effort than our first layout.",
-      "images": ["assets/img/fcs-plant.jpg", "assets/img/fcs-stand.jpg", "assets/img/fcs-exploded.jpg"],
+      "stat": "",
+      "statLabel": "",
+      "images": [
+        "assets/img/fcs-plant.jpg",
+        "assets/img/fcs-stand.jpg",
+        "assets/img/fcs-exploded.jpg"
+      ],
       "caption": "Final plant layout. Below: the stand, assembled and exploded",
-      "fit": "cover"
+      "fit": "cover",
+      "thumbs": "contain"
     },
     {
       "title": "A 12-month supply plan for a product switch",
+      "cvTitle": "12-month supply chain master plan",
       "org": "P&G Winter Internship Summit, case study",
       "date": "Nov 2026",
       "role": "Team lead",
-      "tags": ["Supply chain", "Production planning"],
+      "tools": "Mixed-integer optimisation, Monte Carlo simulation, Excel",
+      "tags": [
+        "Supply chain",
+        "Production planning"
+      ],
       "problem": "Phase out one Venus product and launch another during a demand peak, with late raw material and a 1,200-pallet warehouse limit.",
       "work": [
         "Wrote production, crewing, materials, storage and transport as one mixed-integer model and solved it to proven optimality.",
         "Checked every plan with an independent rule checker and a live Excel model that matched to the dollar.",
         "Stress-tested 59 strategies against 4,000 demand scenarios each."
       ],
-      "result": "99.9% expected fill rate at $1.359M, the cheapest of the 16 plans that met the service target, with no overflow storage.",
-      "images": ["assets/img/png-summit.jpg"],
+      "result": "99.9% expected fill rate with no overflow storage: the plan peaks at 1,133 of 1,200 pallets.",
+      "stat": "16",
+      "statLabel": "plans met the service target. Ours was the cheapest of them, at $1.359M",
+      "images": [
+        "assets/img/png-summit.jpg"
+      ],
       "caption": "P&G Winter Internship Summit 2026",
-      "fit": "cover"
+      "fit": "cover",
+      "thumbs": "cover"
     },
     {
       "title": "A test rig that shows when plastic gears fail",
+      "cvTitle": "Polymer gear test rig",
       "org": "Graduation project, Cairo University",
       "date": "2025 – 2026",
       "role": "Research, market study and fundraising, team of 5",
-      "tags": ["Mechanical design", "Quality"],
-      "problem": "Polymer gears are lighter and cheaper than metal, but engineers lack data on how long they last. Imported rigs are expensive.",
+      "tools": "DFMA, LabVIEW, Arduino, Taguchi design of experiments",
+      "tags": [
+        "Mechanical design",
+        "Quality"
+      ],
+      "problem": "Polymer gears are lighter and cheaper than metal, but engineers lack data on how long they last, and imported rigs are expensive.",
       "work": [
         "Our team designed and built an open-loop rig with adjustable centre distance and a magnetic powder brake.",
         "It records speed, vibration and gear temperature through LabVIEW, a DAQ and Arduino.",
         "A Taguchi test plan covers wear, heat and fatigue life."
       ],
       "result": "A working prototype. Design for manufacture cut its weight by 59.65% and its manufacturing cost from 25,000 to 6,885 EGP.",
-      "images": ["assets/img/rig-cad.jpg", "assets/img/rig-real.jpg", "assets/img/rig-shaft.jpg"],
+      "stat": "",
+      "statLabel": "",
+      "images": [
+        "assets/img/rig-cad.jpg",
+        "assets/img/rig-real.jpg",
+        "assets/img/rig-shaft.jpg"
+      ],
       "caption": "CAD model. Below: the built rig and its shaft assembly",
-      "fit": "contain"
+      "fit": "contain",
+      "thumbs": "cover"
     },
     {
       "title": "Simulating a battery production line",
+      "cvTitle": "Production line simulation and optimisation",
       "org": "11th Engineering Mathematics Research Forum",
       "date": "May 2024",
       "role": "Team leader, 10 members",
-      "tags": ["Production planning", "Continuous improvement"],
+      "tools": "AnyLogic, OptQuest, genetic algorithm",
+      "tags": [
+        "Production planning",
+        "Continuous improvement"
+      ],
       "problem": "Find the settings that give a medium-sized production line its shortest cycle time, without stopping a real line.",
       "work": [
         "Modelled a lead-acid battery line in AnyLogic, from lead rolls to charging.",
         "Compared OptQuest with a genetic algorithm on mean and worst-case cycle time."
       ],
       "result": "3rd place at the forum. OptQuest reached the best mean cycle time, 1,188 seconds.",
-      "images": ["assets/img/sim-line.jpg", "assets/img/sim-award.jpg", "assets/img/sim-trophy.jpg"],
+      "stat": "",
+      "statLabel": "",
+      "images": [
+        "assets/img/sim-line.jpg",
+        "assets/img/sim-award.jpg",
+        "assets/img/sim-trophy.jpg"
+      ],
       "caption": "The 3D line model. Below: the certificate and the 3rd place trophy, Cairo University",
-      "fit": "cover"
+      "fit": "cover",
+      "thumbs": "cover"
     },
     {
       "title": "A plant for 310,000 folding chairs and tables",
+      "cvTitle": "Facility design for 310,000 units a year",
       "org": "Facility planning, Cairo University",
       "date": "Nov 2025 – Dec 2025",
       "role": "Team of 5",
-      "tags": ["Production planning"],
+      "tools": "Routing sheets, make-or-buy, takt time, 3D layout, Excel",
+      "tags": [
+        "Production planning"
+      ],
       "problem": "Plan one factory that makes six foldable furniture products at 72 units an hour.",
       "work": [
         "Wrote routing sheets, process charts and make-or-buy analyses for all six product lines.",
         "Sized machines and labour from takt time and scrap rates, and arranged five zones from receiving to shipping."
       ],
       "result": "A hybrid layout for 310,000 units a year, checked in 3D and in an Excel cost model.",
-      "images": ["assets/img/furniture-inside.jpg", "assets/img/furniture-drills.jpg", "assets/img/furniture-plan.jpg"],
-      "caption": "Assembly hall. Below: drilling stations and the floor plan",
-      "fit": "cover"
+      "stat": "",
+      "statLabel": "",
+      "images": [
+        "assets/img/furniture-plan.jpg",
+        "assets/img/furniture-inside.jpg",
+        "assets/img/furniture-drills.jpg"
+      ],
+      "caption": "Floor plan. Below: the assembly hall and drilling stations in 3D",
+      "fit": "contain",
+      "thumbs": "cover"
     }
   ],
   "cad": [
-    { "title": "Overhead crane hoist with gearbox", "image": "assets/img/cad-crane.jpg" },
-    { "title": "Trommel screen", "image": "assets/img/cad-trommel.jpg" },
-    { "title": "Firefighting three-wheeler", "image": "assets/img/cad-three-wheeler.jpg" },
-    { "title": "Electric hoist", "image": "assets/img/cad-hoist.jpg" },
-    { "title": "Screw jack", "image": "assets/img/cad-jack.jpg" },
-    { "title": "Prototype eco-racer chassis", "image": "assets/img/cad-proto.jpg" }
+    {
+      "title": "Overhead crane hoist with gearbox",
+      "image": "assets/img/cad-crane.jpg"
+    },
+    {
+      "title": "Trommel screen",
+      "image": "assets/img/cad-trommel.jpg"
+    },
+    {
+      "title": "Firefighting three-wheeler",
+      "image": "assets/img/cad-three-wheeler.jpg"
+    },
+    {
+      "title": "Electric hoist",
+      "image": "assets/img/cad-hoist.jpg"
+    },
+    {
+      "title": "Screw jack",
+      "image": "assets/img/cad-jack.jpg"
+    },
+    {
+      "title": "Prototype eco-racer chassis",
+      "image": "assets/img/cad-proto.jpg"
+    }
   ],
   "cadNote": "Modelled in SolidWorks in course and racing teams, with stress analysis in Ansys.",
   "experience": [
     {
-      "role": "Continuous Improvement Engineer, part-time", "org": "MOHM Office Furniture", "place": "Qalyubia", "date": "Oct 2026 – Present",
-      "points": ["Designed and fabricated 5S storage racks that standardise tool access on the shop floor.", "Wrote illustrated assembly manuals for workstations and customers.", "Developed layouts, cleaning maps and sanitation plans across several plant zones."]
+      "role": "Continuous Improvement Engineer, part-time",
+      "org": "MOHM Office Furniture",
+      "place": "Qalyubia",
+      "date": "Oct 2026 – Present",
+      "points": [
+        "Designed and fabricated 5S storage racks that standardise tool access on the shop floor.",
+        "Wrote illustrated assembly manuals for workstations and customers.",
+        "Developed layouts, cleaning maps and sanitation plans across several plant zones."
+      ]
     },
     {
-      "role": "Continuous Improvement Intern, team leader", "org": "MOHM Office Furniture", "place": "Qalyubia", "date": "Jul 2026 – Sep 2026",
-      "points": ["Led 10 people across four factories to analyse 150+ processes for four high-runner products, and presented the results to the CEO.", "Developed process flow diagrams, PFMEAs and quality control plans, with new quality gates and CAPA based on experiments and root cause analysis.", "Sourced and costed 50+ precision measuring devices."]
+      "role": "Continuous Improvement Intern, team leader",
+      "org": "MOHM Office Furniture",
+      "place": "Qalyubia",
+      "date": "Jul 2026 – Sep 2026",
+      "points": [
+        "Led 10 people across four factories to analyse 150+ processes for four high-runner products, and presented the results to the CEO.",
+        "Developed process flow diagrams, PFMEAs and quality control plans, with new quality gates and CAPA based on experiments and root cause analysis.",
+        "Sourced and costed 50+ precision measuring devices."
+      ]
     },
     {
-      "role": "Mechanical R&D Head", "org": "Cairo University Eco-Racing Team", "place": "Giza", "date": "Jul 2025 – Apr 2026",
-      "points": ["Built and led the mechanical R&D team, named Best Mechanical Team after four months.", "Placed 1st regionally and 4th globally in the team's category at Shell Eco-marathon Qatar 2026."]
+      "role": "Mechanical R&D Head",
+      "org": "Cairo University Eco-Racing Team",
+      "place": "Giza",
+      "date": "Jul 2025 – Apr 2026",
+      "points": [
+        "Built the mechanical R&D team from zero and led it to Best Mechanical Team after four months.",
+        "Led vehicle research, design and carbon footprint work, and ran workshop safety and 5S.",
+        "Placed 1st regionally and 4th globally in the team's category at Shell Eco-marathon Qatar 2026."
+      ]
     },
     {
-      "role": "Supply Chain Operations Intern", "org": "Breadfast", "place": "New Cairo", "date": "Jul 2025 – Aug 2025",
-      "points": ["Optimised reorder points and min-max levels in Excel and Power BI, for a projected 15% fewer stockouts.", "Ran time studies on picking routes and fixed slotting problems to improve order accuracy."]
+      "role": "Supply Chain Operations Intern",
+      "org": "Breadfast",
+      "place": "New Cairo",
+      "date": "Jul 2025 – Aug 2025",
+      "points": [
+        "Optimised reorder points and min-max levels in Excel and Power BI, for a projected 15% fewer stockouts.",
+        "Ran time studies on picking routes and fixed slotting problems to improve order accuracy."
+      ]
     },
     {
-      "role": "Mechanical Design Trainee", "org": "Enppi", "place": "Cairo", "date": "Aug 2025",
-      "points": ["Trained in HVAC, piping, pressure vessels and rotating machinery at an EPC contractor."]
+      "role": "Mechanical Design Trainee",
+      "org": "Enppi",
+      "place": "Cairo",
+      "date": "Aug 2025",
+      "points": [
+        "Trained in HVAC, piping, pressure vessels and rotating machinery at an EPC contractor."
+      ]
     },
     {
-      "role": "Body & Chassis and Logistics Member", "org": "Cairo University Eco-Racing Team", "place": "Giza", "date": "Sep 2024 – Jun 2025",
-      "points": ["Co-engineered a full carbon-fibre body and chassis with SolidWorks and Ansys.", "Led the 12-member Technical Innovation Award entry at Shell Eco-marathon Qatar 2025."]
+      "role": "Body & Chassis and Logistics Member",
+      "org": "Cairo University Eco-Racing Team",
+      "place": "Giza",
+      "date": "Sep 2024 – Jun 2025",
+      "points": [
+        "Co-engineered a full carbon-fibre body and chassis with SolidWorks and Ansys.",
+        "Led the 12-member Technical Innovation Award entry at Shell Eco-marathon Qatar 2025."
+      ]
     },
     {
-      "role": "Maintenance Trainee", "org": "Komatsu", "place": "Giza", "date": "Sep 2024",
-      "points": ["Inspected, dismantled and assembled hydraulic pumps, control valves and lifting cylinders."]
+      "role": "Maintenance Trainee",
+      "org": "Komatsu",
+      "place": "Giza",
+      "date": "Sep 2024",
+      "points": [
+        "Inspected, dismantled and assembled hydraulic pumps, control valves and lifting cylinders."
+      ]
     },
     {
-      "role": "Engineering Trainee", "org": "Suez Oil Processing Company", "place": "Suez", "date": "Aug 2024",
-      "points": ["Worked on heat exchangers, valves and piping, with safety procedures and materials testing."]
+      "role": "Engineering Trainee",
+      "org": "Suez Oil Processing Company",
+      "place": "Suez",
+      "date": "Aug 2024",
+      "points": [
+        "Worked on heat exchangers, valves and piping, with safety procedures and materials testing."
+      ]
     },
     {
-      "role": "Continuous Improvement Intern", "org": "Union Powder Coatings", "place": "10th of Ramadan City", "date": "Jul 2024 – Aug 2024",
-      "points": ["Redesigned the plant layout with Lean, 5S and spaghetti diagrams in SolidWorks and Visio, for 30% higher productivity.", "Cut non-value-added movement by about 40% using PDCA and motion study."]
+      "role": "Continuous Improvement Intern",
+      "org": "Union Powder Coatings",
+      "place": "10th of Ramadan City",
+      "date": "Jul 2024 – Aug 2024",
+      "points": [
+        "Redesigned the plant layout with Lean, 5S and spaghetti diagrams in SolidWorks and Visio, for 30% higher productivity.",
+        "Cut non-value-added movement by about 40% using PDCA and motion study."
+      ]
     },
     {
-      "role": "Maintenance Trainee", "org": "Renault", "place": "Giza", "date": "Jun 2024 – Jul 2024",
-      "points": ["Overhauled engines and serviced transmissions, steering and suspension."]
+      "role": "Maintenance Trainee",
+      "org": "Renault",
+      "place": "Giza",
+      "date": "Jun 2024 – Jul 2024",
+      "points": [
+        "Overhauled engines and serviced transmissions, steering and suspension."
+      ]
     }
   ],
   "education": [
-    { "title": "B.Sc. Mechanical Design and Production Engineering", "org": "Cairo University, Faculty of Engineering", "date": "Class of 2027" }
+    {
+      "title": "B.Sc. Mechanical Design and Production Engineering",
+      "org": "Cairo University, Faculty of Engineering",
+      "date": "Class of 2027"
+    }
   ],
   "skills": [
-    { "group": "Lean and quality", "items": ["Continuous improvement", "PFMEA", "Quality control plans", "RCA and CAPA", "5S+1", "Kaizen", "PDCA", "Motion study", "Lean Six Sigma"] },
-    { "group": "Design and simulation", "items": ["SolidWorks", "Ansys (FEA, CFD, ACP)", "GD&T", "DFMA", "Machine design", "AnyLogic", "Visio", "Layout design"] },
-    { "group": "Supply chain and ERP", "items": ["Supply chain planning", "Inventory management", "Procurement", "Forecasting", "SAP S/4HANA (PP, Financials)"] },
-    { "group": "Data and programming", "items": ["Advanced Excel", "Power BI", "MATLAB", "C++"] },
-    { "group": "Languages", "items": ["Arabic (native)", "English (fluent)"] }
+    {
+      "group": "Lean and quality",
+      "items": [
+        "Continuous improvement",
+        "PFMEA",
+        "Quality control plans",
+        "RCA and CAPA",
+        "5S+1",
+        "Kaizen",
+        "PDCA",
+        "Motion study",
+        "Lean Six Sigma"
+      ]
+    },
+    {
+      "group": "Design and simulation",
+      "items": [
+        "SolidWorks",
+        "Ansys (FEA, CFD, ACP)",
+        "GD&T",
+        "DFMA",
+        "Machine design",
+        "AnyLogic",
+        "Visio",
+        "Layout design"
+      ]
+    },
+    {
+      "group": "Supply chain and ERP",
+      "items": [
+        "Supply chain planning",
+        "Inventory management",
+        "Procurement",
+        "Forecasting",
+        "SAP S/4HANA (PP, Financials)"
+      ]
+    },
+    {
+      "group": "Data and programming",
+      "items": [
+        "Advanced Excel",
+        "Power BI",
+        "MATLAB",
+        "C++"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "Arabic (native)",
+        "English (fluent)"
+      ]
+    }
   ],
   "certificates": [
-    { "title": "Shell Eco-marathon 2026, certificate of results", "org": "Shell", "date": "Jan 2026" },
-    { "title": "Shell NXplorers Pro", "org": "Shell", "date": "Sep 2025" },
-    { "title": "SAP S/4HANA and enterprise ERP", "org": "SAP Learning Journey", "date": "Jun 2025" },
-    { "title": "Composite Materials Overview for Engineers", "org": "University of Washington", "date": "Sep 2024" },
-    { "title": "Certificate of Excellence, AAKRUTI Global design contest", "org": "Dassault Systèmes SOLIDWORKS", "date": "2024" },
-    { "title": "Hydraulic and pneumatic systems workshop", "org": "Pascal Academy", "date": "Mar 2024" }
+    {
+      "title": "Shell Eco-marathon 2026, certificate of results",
+      "org": "Shell",
+      "date": "Jan 2026"
+    },
+    {
+      "title": "Shell NXplorers Pro",
+      "org": "Shell",
+      "date": "Sep 2025"
+    },
+    {
+      "title": "SAP S/4HANA and enterprise ERP",
+      "org": "SAP Learning Journey",
+      "date": "Jun 2025"
+    },
+    {
+      "title": "Composite Materials Overview for Engineers",
+      "org": "University of Washington",
+      "date": "Sep 2024"
+    },
+    {
+      "title": "Certificate of Excellence, AAKRUTI Global design contest",
+      "org": "Dassault Systèmes SOLIDWORKS",
+      "date": "2024"
+    },
+    {
+      "title": "Hydraulic and pneumatic systems workshop",
+      "org": "Pascal Academy",
+      "date": "Mar 2024"
+    }
   ],
   "volunteering": [
-    { "title": "Food packaging volunteer", "org": "Egyptian Food Bank", "date": "Sep 2025" }
+    {
+      "title": "Food packaging volunteer",
+      "org": "Egyptian Food Bank",
+      "date": "Sep 2025"
+    }
   ]
 };

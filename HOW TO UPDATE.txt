@@ -11,3 +11,8 @@ HOW TO UPDATE YOUR WEBSITE, CV AND PORTFOLIO
 New photo: copy it into assets/img, then type its path in edit.html, for example assets/img/my-photo.jpg
 
 Everything on the website is public. Never put your ID, passport, home address or grades in these files.
+
+LINKS FOR A SPECIFIC JOB: these open the site with only the matching projects showing.
+https://abdalahgamal.github.io/?focus=Quality#work
+Other words you can use after focus=  Leadership, Continuous%20improvement, Production%20planning,
+Supply%20chain, Mechanical%20design
