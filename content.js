@@ -16,7 +16,7 @@ window.CONTENT = {
     "heroPhoto": "assets/img/me.webp",
     "heroCaption": "Portrait of Abdullah Gamal Elgebaly",
     "portrait": "assets/img/portrait.jpg",
-    "summary": "Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, quality, supply chain and maintenance. Led a 10-member team through 150+ process analyses across four MOHM factories and presented the results to the CEO. Headed mechanical R&D for the Cairo University Eco-Racing Team, 4th in its category at Shell Eco-marathon Qatar 2026. Strong in Lean, PFMEA, SolidWorks and production simulation.",
+    "summary": "Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, quality, supply chain and maintenance. Led a 10-member team through 150+ process analyses across four MOHM factories and presented the results to the CEO. Led a 5-member team designing a laptop stand and the plant to make 150,000 a year. Headed mechanical R&D for the Cairo University Eco-Racing Team, 4th in its category at Shell Eco-marathon Qatar 2026. Strong in Lean, PFMEA, SolidWorks and production simulation.",
     "endPhoto": "assets/img/eco-track.jpg"
   },
   "figures": [
@@ -50,7 +50,7 @@ window.CONTENT = {
     },
     {
       "title": "Production planning",
-      "proof": "Planned plants for 150,000 and 310,000 units a year, from routing and takt time to the final layout.",
+      "proof": "Led a team of 5 that planned a plant for 150,000 laptop stands a year, and co-planned another for 310,000 furniture units, from routing to final layout.",
       "tag": "Production planning"
     },
     {
@@ -74,7 +74,8 @@ window.CONTENT = {
       "tools": "PFMEA, control plans, RCA, CAPA, process flow diagrams",
       "tags": [
         "Continuous improvement",
-        "Quality"
+        "Quality",
+        "Leadership"
       ],
       "problem": "The brief was to cut defects and production time on four high-runner products, made across sheet metal, tube, wood and upholstery factories.",
       "work": [
@@ -138,10 +139,12 @@ window.CONTENT = {
       "tools": "SolidWorks, CRAFT, MCRAFT, MULTIPLE, capacity planning",
       "tags": [
         "Production planning",
-        "Mechanical design"
+        "Mechanical design",
+        "Leadership"
       ],
       "problem": "Design a new product and the plant that makes 150,000 of them a year, inside an existing 400 m² building.",
       "work": [
+        "Led a 5-member team from the first product idea to the final 3D plant layout.",
         "Designed the FCS-360 stand: 360° swivel, two fans, sized for 15.6-inch laptops, with 12 SolidWorks drawing sheets.",
         "Worked out make-or-buy, routing and capacity for 600 stands a day at a 90-second takt.",
         "Compared layouts from CRAFT, MCRAFT, MULTIPLE and graph-based methods, then built the final one in 3D."
@@ -169,7 +172,8 @@ window.CONTENT = {
       "tools": "Mixed-integer optimisation, Monte Carlo simulation, Excel",
       "tags": [
         "Supply chain",
-        "Production planning"
+        "Production planning",
+        "Leadership"
       ],
       "problem": "Phase out one Venus product and launch another during a demand peak, with late raw material and a 1,200-pallet warehouse limit.",
       "work": [
@@ -229,7 +233,8 @@ window.CONTENT = {
       "tools": "AnyLogic, OptQuest, genetic algorithm",
       "tags": [
         "Production planning",
-        "Continuous improvement"
+        "Continuous improvement",
+        "Leadership"
       ],
       "problem": "Find the settings that give a medium-sized production line its shortest cycle time, without stopping a real line.",
       "work": [
