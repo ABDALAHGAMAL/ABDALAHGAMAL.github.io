@@ -9,6 +9,9 @@ HOW TO UPDATE YOUR WEBSITE, CV AND PORTFOLIO
    The website changes in about a minute and the online PDFs rebuild themselves.
 
 New photo: copy it into assets/img, then type its path in edit.html, for example assets/img/my-photo.jpg
+Each project has its own Color and its own list of Images. The page arranges the photos by itself,
+so you can add, remove or reorder them freely.
+If you change the big opening photo (Hero photo), empty the Hero front field, because it is a cut-out of the old one.
 
 Everything on the website is public. Never put your ID, passport, home address or grades in these files.
 

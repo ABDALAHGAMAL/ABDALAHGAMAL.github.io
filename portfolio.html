@@ -2,39 +2,51 @@
 <html lang="en"><head><meta charset="utf-8"><title>Portfolio</title><meta name="viewport" content="width=1280"><meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/base.css"><style>
 @page{size:1280px 720px;margin:0}
-body{font-size:18px;line-height:1.45}
+body{font-size:17px;line-height:1.45}
 .s{width:1280px;height:720px;overflow:hidden;position:relative;break-after:page;break-inside:avoid;margin:auto;background:#fff}
-.s:last-child{break-after:auto}@media screen{body{background:#c9cbd8}.s{margin-bottom:24px}}
-.cov{background:var(--blue);color:#fff;display:grid;grid-template-columns:600px 680px}
-.cov>div{padding:64px 48px 56px 64px;display:flex;flex-direction:column;gap:22px;justify-content:center}.cov h1{font-size:70px;line-height:.98}
-.cov img{width:680px;height:720px;object-fit:cover;object-position:38% 40%}
-.pad{padding:48px 64px;display:flex;flex-direction:column;justify-content:center}h2{font-size:42px}
-.f{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-top:44px}.f .num{font-size:62px;color:var(--blue)}.f p{color:var(--soft);font-size:17px;margin-top:6px}
-.p{display:grid;grid-template-columns:660px 620px}
-.p .im{display:grid;gap:8px;height:720px;background:#fff}.p .im img{min-height:0}.p .im.n3{grid-template:minmax(0,1fr) 210px/1fr 1fr}.p .im.n2{grid-template:1fr 230px/1fr}.p .im img{width:100%;height:100%;object-fit:cover}.p .im.n3 img:first-child{grid-column:1/-1}
-.p .im.contain img:first-child{object-fit:contain}.p .im.tc img:not(:first-child){object-fit:contain}
-.p .im.n1{grid-template:minmax(0,1fr) 230px/1fr;gap:0;background:var(--deep)}.stat{color:#fff;display:flex;gap:28px;align-items:center;padding:0 48px}.stat .num{flex:none;font-size:84px}.stat p{font-size:21px;line-height:1.35}
-.tools{font-size:15px;color:var(--soft);margin-top:14px}
-.no{position:absolute;right:28px;bottom:18px;font-size:14px;color:var(--soft)}.cad .no{color:#cdd2f5}
-.col{display:grid;grid-template-columns:1fr 1fr;gap:0 52px}
-.p .tx{padding:40px 52px 40px 44px;display:flex;flex-direction:column;justify-content:center}.p h2{font-size:34px;margin-bottom:12px}
-.meta{color:var(--soft);font-size:17px;margin-bottom:14px}.meta b{color:var(--ink);display:block}
-.p ul{margin:12px 0 18px}.p li{margin-bottom:6px}.p .tx{font-size:18px}
-.res{background:var(--blue);color:#fff;padding:14px 18px;font-weight:600}
-.cad{background:var(--deep);color:#fff}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 20px;margin-top:22px}.g img{width:100%;height:214px;object-fit:contain;background:#fff;padding:10px}.g p{font-size:16px;margin-top:6px}
-.e{display:grid;grid-template-columns:1fr 1fr;gap:0 52px;margin-top:26px}.e div{border-top:1px solid var(--line);padding:9px 0;font-size:16px;line-height:1.35}.e i{display:block;font-style:normal;margin-top:3px}.e b{display:block}.e span{color:var(--soft)}
-.end{background:var(--blue);color:#fff;display:grid;grid-template-columns:1fr 300px;gap:60px;align-items:center;padding:64px}.end img{width:300px;height:400px;object-fit:cover;object-position:50% 20%}.end h2{font-size:58px;margin-bottom:26px}.end p{font-size:22px;margin-bottom:8px}
+.s:last-child{break-after:auto}@media screen{body{background:var(--road)}.s{margin-bottom:24px}}
+h2{font-size:84px}h4{font:700 22px/1 var(--head);margin:0 0 9px}.meta b{display:block;font-size:18px}li{margin-bottom:6px}
+.mr{display:flex;gap:8px;overflow:hidden}.mr+.mr{margin-top:8px}.mr>div{position:relative;height:100%}.mr img{width:100%;height:100%;object-fit:cover}.mr img.cut{object-fit:contain;padding:14px 24px}
+.ph,.front{position:absolute;left:0;top:-356px;width:1280px;height:auto}.cov h1{position:absolute;left:54px;right:0;top:10px;font-size:145px;line-height:.86;color:var(--blue);white-space:nowrap}.cov h1 span+span{margin-left:.2em}
+.cov h1 span{display:inline-block}
+.band{position:absolute;inset:auto 0 0;background:var(--road);color:#fff;border-top:7px solid #fff;padding:26px 54px 28px;display:grid;grid-template-columns:350px 1fr auto;gap:46px;align-items:center}
+.band .t{font:700 36px/1 var(--head)}.band .t span{display:block;font:400 16px/1.4 var(--text);margin-top:7px}.band .open{font-weight:600;margin-top:4px}.web{font:700 28px/1 var(--head);background:var(--gantry);color:var(--ink);padding:15px 20px 16px;text-decoration:none;border-radius:3px}
+.grid{background:var(--road) url(assets/img/asphalt.jpg) center/cover;color:#fff;padding:58px 54px}.grid h2{font-size:92px}.grid .sum{max-width:78ch;margin-top:24px;font-size:19px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:38px;margin-top:54px}.slot{border-top:7px solid #fff;padding:20px 0 0 22px;position:relative}.slot::before,.slot::after{content:"";position:absolute;top:0;width:7px;height:32px;background:#fff}.slot::before{left:0}.slot::after{right:0}
+.slot:nth-child(even){transform:translateY(38px)}.slot .num{font-size:112px}.slot p{margin-top:10px;font-size:17px}
+.job{background:var(--c);color:var(--k)}.stat .num{font-size:92px;line-height:.86;white-space:nowrap}.wall .stat .long{font-size:66px}.stat p{font-weight:600;font-size:17px;line-height:1.35;margin-top:8px}
+.wall .cols{position:absolute;inset:328px 0 0;padding:32px 54px 0;display:grid;grid-template-columns:400px 1fr 270px;gap:44px}.wall h2{font-size:60px}.wall .meta{margin:14px 0 12px}.wall .cols{font-size:16px}.res{margin-top:12px}
+.side .im{position:absolute;top:0;left:0;width:660px}.side .tx{position:absolute;inset:0 0 0 660px;padding:0 54px 0 46px;display:flex;flex-direction:column;justify-content:center;gap:16px;font-size:16px}.side.flip .im{left:620px}.side.flip .tx{inset:0 660px 0 0;padding:0 46px 0 54px}
+.side h2{font-size:64px}.side .stat{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:end}.side .stat p{margin:0 0 4px}.side .stat .num{font-size:76px}.side .res{margin-top:4px;font-weight:600}
+.cad{background:var(--sky);padding:46px 54px}.cad .note{position:absolute;left:54px;top:136px}.cad .g{position:absolute;inset:180px 54px 34px;display:grid;grid-template:1fr 1fr/2fr 1fr 1fr 1fr;gap:18px 22px}.cad .g div{display:flex;flex-direction:column}.cad .g div:first-child{grid-row:1/3}.cad img{width:100%;flex:1;min-height:0;object-fit:contain;mix-blend-mode:multiply}.cad .g p{font:700 21px/1.05 var(--head);margin-top:8px}
+.exp{padding:44px 54px 0}.exp .g{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:22px}.exp .pic{height:310px;width:100%;object-fit:cover;background:var(--blue);color:#fff;font:800 46px/.92 var(--head);display:flex;align-items:end;padding:16px}.exp img.pic{padding:0}
+.exp h3{font-size:25px;line-height:1;margin:14px 0 6px;font-weight:700}.exp .d{font-size:14.5px;line-height:1.35}.exp .d b{display:block}.exp .w{font-size:14.5px;line-height:1.4;margin-top:8px}
+.way{background:var(--gantry)}.way h2{position:absolute;left:40px;bottom:44px;width:170px}.way>div:last-child{position:absolute;left:216px;top:0;width:1064px}
+.know{padding:44px 54px}.know .g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 40px;margin-top:24px}.know h2{font-size:64px}.know .g div{border-top:2px solid var(--ink);padding-top:9px;font-size:16px;line-height:1.4}.know h4{margin-bottom:4px}.know .m{position:absolute;left:54px;width:1172px;bottom:40px}.know .m .mr>div{border:1px solid var(--line)}
+.end .bg{position:absolute;width:1280px;height:720px;object-fit:cover;object-position:50% 100%}.end h2{position:absolute;left:54px;top:36px;font-size:190px;color:var(--blue)}.end .band{grid-template-columns:auto 1fr auto;font-size:19px}.end .band a{text-underline-offset:4px}.end .links p+p{margin-top:4px}
 </style></head><body><main id="m"></main>
-<script src="content.js"></script><script src="assets/lib.js"></script><script>{
+<script src="content.js"></script><script src="assets/sizes.js"></script><script src="assets/lib.js"></script><script>{
 document.title=P.name+' portfolio';
-const it=(a)=>each(a,x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span>${x[2]?`<i>${esc(x[2])}</i>`:''}</div>`);let n=1;const no=()=>`<p class="no">${esc(P.name)}, ${++n}</p>`;
-const xs=C.experience.map(e=>[e.role,e.org+', '+e.date,e.points[0]]);
+const web=P.website?`<a class="web" href="${esc(P.website)}">${esc(bare(P.website))}</a>`:'<span></span>';
+const what=p=>/^(Team of|Research)/.test(p.role)?'What we did':'What I did';
+const stat=p=>p.stat?`<div class="stat"><div class="num${p.stat.length>7?' long':''}">${esc(p.stat)}</div><p>${esc(p.statLabel)}</p></div>`:'';
+const meta=p=>`<p class="meta"><b>${esc(p.org)}</b>${esc(p.role)}, <span class="nw">${esc(p.date)}</span></p>`;
+let side=0;
+// the wide layout shows as many photos as fit in one row across the page
+const strip=a=>{const o=[];let r=0;for(const s of a||[]){if(o.length&&r+ratio(s)>5.6)break;if(r>=3.2)break;o.push(s);r+=ratio(s)}return o};
+const job=p=>{const col=`--c:${esc(p.color||'#2341ad')};--k:${inkOn(p.color||'#2341ad')}`;
+ if(p.layout==='wall'&&(p.images||[]).length>1)return `<div class="s job wall" style="${col}">${mosaic(strip(p.images),1280,328)}<div class="cols"><div><h2>${esc(p.title)}</h2>${meta(p)}</div><div><p style="margin-bottom:16px">${esc(p.problem)}</p><h4>${what(p)}</h4>${list(p.work)}</div><div>${stat(p)}<p class="res">${esc(p.result)}</p></div></div></div>`;
+ const one=(p.images||[]).length===1;return `<div class="s job side ${side++%2?'flip':''}" style="${col}"><div class="im">${mosaic(p.images,660,720)}</div><div class="tx"><h2>${esc(p.title)}</h2>${meta(p)}<p>${esc(p.problem)}</p><div><h4>${what(p)}</h4>${list(p.work)}</div>${stat(p)}<p class="res">${esc(p.result)}</p></div></div>`.replace(one&&p.focus?'<img class=""':'\0',`<img style="object-position:${esc(p.focus)}"`)};
+const xp=(a,t)=>`<div class="s exp"><h2>${t}</h2><div class="g">${each(a,e=>`<div>${e.image?`<img class="pic" src="${esc(e.image)}" style="object-position:${esc(e.focus||'50% 30%')}" alt="">`:`<div class="pic">${esc(e.org)}</div>`}<h3>${esc(e.role)}</h3><p class="d"><b>${esc(e.org)}</b>${esc(e.date)}</p><p class="w">${esc(e.points[0])}</p></div>`)}</div></div>`;
+const X=[];for(let i=0;i<C.experience.length;i+=5)X.push(C.experience.slice(i,i+5));
+const seen=C.certificates.filter(c=>c.image);
 document.getElementById('m').innerHTML=`
-<div class="s cov"><div><h1>${esc(P.name)}</h1><p style="font-size:24px;font-weight:600;line-height:1.3">${esc(P.title)}</p><p style="font-size:18px">${P.school?esc(P.school)+'<br>':''}${esc(P.availability)}</p></div><img src="${esc(P.heroPhoto)}" alt=""></div>
-<div class="s pad"><h2>What I do</h2><p style="font-size:25px;line-height:1.4;max-width:1000px;margin-top:22px">${esc(P.intro)}</p><p style="max-width:1060px;margin-top:22px;color:var(--soft)">${esc(P.summary)}</p><div class="f">${each(C.figures,f=>`<div><div class="num">${esc(f.value)}</div><p>${esc(f.label)}</p></div>`)}</div>${no()}</div>
-${each(C.projects,p=>{const im=(p.images||[]).slice(0,3);return `<div class="s p"><div class="im n${im.length} ${p.fit==='contain'?'contain':''} ${p.thumbs==='contain'?'tc':''}">${each(im,s=>`<img${p.focus?` style="object-position:${esc(p.focus)}"`:''} src="${esc(s)}" alt="">`)}${im.length===1?`<div class="stat">${p.stat?`<div class="num">${esc(p.stat)}</div><p>${esc(p.statLabel)}</p>`:''}</div>`:''}</div><div class="tx"><h2>${esc(p.title)}</h2><p class="meta"><b>${esc(p.org)}</b>${esc(p.role)}, <span class="nw">${esc(p.date)}</span></p><p>${esc(p.problem)}</p>${list(p.work)}<p class="res">${esc(p.result)}</p>${p.tools?`<p class="tools">${esc(p.tools)}</p>`:''}</div>${no()}</div>`})}
-<div class="s pad cad"><h2>Machine design models</h2><p style="margin-top:8px">${esc(C.cadNote)}</p><div class="g">${each(C.cad.slice(0,6),c=>`<div><img src="${esc(c.image)}" alt=""><p>${esc(c.title)}</p></div>`)}</div>${no()}</div>
-<div class="s pad"><h2>Experience</h2><div class="e">${it(xs)}</div>${no()}</div>
-<div class="s pad"><div class="col"><div><h2 style="font-size:36px">Skills</h2><div class="e" style="grid-template-columns:1fr">${it(C.skills.map(s=>[s.group,s.items.join(', ')]))}</div></div><div><h2 style="font-size:36px">Education and certificates</h2><div class="e" style="grid-template-columns:1fr">${it([...C.education,...C.certificates].map(c=>[c.title,c.org+', '+c.date]))}</div></div></div>${no()}</div>
-<div class="s end"><div><h2>Let's talk</h2><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p>${P.phone?`<p>${esc(P.phone)}</p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p>${P.website?`<p><a href="${esc(P.website)}">${esc(bare(P.website))}</a></p>`:''}</div><img src="${esc(P.portrait)}" alt=""></div>`;
+<div class="s cov"><img class="ph" src="${esc(P.heroPhoto)}" alt=""><h1>${each(P.name.split(' '),w=>`<span>${esc(w)}</span>`)}</h1>${P.heroFront?`<img class="front" src="${esc(P.heroFront)}" alt="">`:''}<div class="band"><p class="t">${esc(P.title)}<span>${esc(P.school)}</span></p><div><p>${esc(P.intro)}</p><p class="open">${esc(P.availability)}</p></div>${web}</div></div>
+<div class="s grid"><h2>What I bring to your team</h2><p class="sum">${esc(P.summary)}</p><div class="slots">${each(C.figures,f=>`<div class="slot"><div class="num">${esc(f.value)}</div><p>${esc(f.label)}</p></div>`)}</div></div>
+${each(C.projects,job)}
+<div class="s cad"><h2>Machine design models</h2><p class="note">${esc(C.cadNote)}</p><div class="g">${each(C.cad.slice(0,7),c=>`<div><img src="${esc(c.image)}" alt=""><p>${esc(c.title)}</p></div>`)}</div></div>
+${X.map((a,i)=>xp(a,i?'Earlier experience':'Experience')).join('')}
+${(C.moments||[]).length?`<div class="s way"><h2>Along the way</h2><div>${mosaic(C.moments,1064,720,x=>x.image)}</div></div>`:''}
+<div class="s know"><h2>Skills and education</h2><div class="g">${each(C.skills,s=>`<div><h4>${esc(s.group)}</h4>${esc(s.items.join(', '))}</div>`)}${each(C.education,e=>`<div><h4>${esc(e.title)}</h4>${esc(e.org)}, ${esc(e.date)}</div>`)}</div>${seen.length?`<div class="m"><p style="margin-bottom:12px"><b>Certificates:</b> ${esc(C.certificates.map(c=>c.title).join(' · '))}</p>${mosaic(seen,1172,264,x=>x.image)}</div>`:''}</div>
+<div class="s end"><img class="bg" src="${esc(P.endPhoto||P.heroPhoto)}" alt=""><h2>Let's talk</h2><div class="band"><p class="t">${esc(P.name)}</p><div class="links"><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p>${P.phone?`<p>${esc(P.phone)}</p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p></div>${web}</div></div>`;
 }</script></body></html>

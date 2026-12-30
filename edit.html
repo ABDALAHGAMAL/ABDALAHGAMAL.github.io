@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Edit my website</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/base.css"><style>
-body{font-size:16px}header{position:sticky;top:0;z-index:2;background:var(--blue);color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}header h1{font-size:20px;margin-right:auto}
+body{font-size:16px}header{position:sticky;top:0;z-index:2;background:var(--sky);padding:14px 20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}header h1{font-size:30px;margin-right:auto}
 main{max-width:900px;margin:auto;padding:20px 16px 80px}details{border:1px solid var(--line);border-radius:4px;margin:10px 0;background:#fff}summary{cursor:pointer;padding:13px 14px;font-weight:600}details>div{padding:0 14px 14px}
 label{display:block;margin:10px 0;font-weight:600;font-size:15px}textarea{display:block;width:100%;margin-top:4px;font:16px/1.45 "Instrument Sans",sans-serif;padding:9px 11px;border:1.5px solid #8b8fa8;border-radius:4px;field-sizing:content;min-height:44px;resize:vertical}
-button{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:4px;border:1.5px solid #8b8fa8;background:#fff;color:var(--ink);cursor:pointer}header button{background:var(--hot);border-color:var(--hot);padding:0 22px}
-.b{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#msg{flex-basis:100%}#msg:empty{display:none}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+button{font:600 15px "Instrument Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:4px;border:1.5px solid #8b8fa8;background:#fff;color:var(--ink);cursor:pointer}header button{background:var(--gantry);border-color:var(--gantry);padding:0 22px}
+.b{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#msg{flex-basis:100%}#msg:empty{display:none}:focus-visible{outline:3px solid var(--gantry);outline-offset:2px}
 </style></head><body>
 <header><h1>Edit my website</h1><a href="index.html" target="_blank">See website</a><a href="https://github.com/ABDALAHGAMAL/ABDALAHGAMAL.github.io/upload/main" target="_blank" rel="noopener">Upload to GitHub</a><button id="save" type="button">Save content.js</button><div id="msg" role="status"></div></header>
 <main><p>Change any text below, then press Save and replace the old <b>content.js</b> with the new one. The website, CV and portfolio all read from it. To use a new photo, put it in <b>assets/img</b> and type its path.</p><div id="f"></div></main>
@@ -14,7 +14,7 @@ let D=structuredClone(window.CONTENT),dirty=false;const open=new Set();
 const nice=k=>String(k).replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
 const el=(t,o={},...k)=>{const e=Object.assign(document.createElement(t),o);e.append(...k);return e};
 const blank=v=>Array.isArray(v)?[]:v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,blank(x)])):'';
-const hints={focus:'which part of the photo stays visible, for example 50% 60%',fit:'cover fills the frame, contain shows the whole picture',thumbs:'cover or contain, for the two small pictures',cvTitle:'plainer title used only in the CV, may be empty',stat:'big number shown under a project that has one photo, may be empty',tag:'must match one of the project tags',school:'shown under your title'};
+const hints={focus:'which part of the photo stays visible, for example 50% 30%',color:'background colour of this project, for example #2341ad. Text turns black or white by itself',layout:'wall puts the photos across the page, side puts them beside the text',images:'the first ones are shown biggest. Photos, transparent .webp or .png pictures, or a short .mp4 with a .jpg of the same name beside it',cvTitle:'plainer title used only in the CV, may be empty',stat:'big number shown with this project, may be empty',tag:'must match one of the project tags',school:'shown under your title',heroPhoto:'the big opening photo',heroFront:'the same photo with the background removed, so your name stands behind you. Empty it if you change the opening photo',endPhoto:'photo behind the contact section',moments:'photos in the orange strip',website:'shown in the CV and portfolio',image:'path of the photo, may be empty'};
 const field=(o,k,name)=>{const t=el('textarea',{value:o[k],rows:1});t.oninput=()=>{o[k]=t.value;dirty=true};return el('label',{},name,hints[k]?el('span',{textContent:' ('+hints[k]+')',style:'font-weight:400;color:var(--soft)'}):'',t)};
 const box=(title,path,body)=>{const d=el('details',{open:open.has(path)},el('summary',{textContent:title}),el('div',{},...body));d.ontoggle=()=>d.open?open.add(path):open.delete(path);return d};
 const tools=(a,i,draw)=>{const mv=n=>()=>{const[x]=a.splice(i,1);a.splice(n,0,x);dirty=true;draw()};const r=el('div',{className:'b'});
@@ -25,7 +25,7 @@ const view=(o,k,path)=>{const v=o[k];if(typeof v==='string')return field(o,k,nic
  if(Array.isArray(v)){const objs=v.length?typeof v[0]==='object':!(k in samples);
   const kids=v.map((x,i)=>objs?box(x.title||x.role||x.group||x.value||'New item',path+'/'+i,[...Object.keys(x).map(n=>view(x,n,path+'/'+i+'/'+n)),tools(v,i,draw)]):el('div',{},field(v,i,nice(k)+' '+(i+1)),tools(v,i,draw)));
   const src=objs?(v[0]||(window.CONTENT[k]||[])[0]):'';
-  kids.push(el('div',{className:'b'},el('button',{type:'button',textContent:'Add',onclick:()=>{v.push(objs?blank(src):'');dirty=true;draw()}})));return box(nice(k),path,kids)}
+  kids.push(el('div',{className:'b'},el('button',{type:'button',textContent:'Add',onclick:()=>{v.push(objs?blank(src):'');dirty=true;draw()}})));return box(nice(k)+(hints[k]?' ('+hints[k]+')':''),path,kids)}
  return box(nice(k),path,Object.keys(v).map(n=>view(v,n,path+'/'+n)))};
 const draw=()=>{const y=scrollY;document.getElementById('f').replaceChildren(...Object.keys(D).map(k=>view(D,k,k)));scrollTo(0,y)};
 draw();

@@ -14,9 +14,11 @@ window.CONTENT = {
     "linkedin": "https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218",
     "website": "https://abdalahgamal.github.io",
     "heroPhoto": "assets/img/hero.jpg",
-    "heroCaption": "Lusail International Circuit, Shell Eco-marathon Qatar 2025",
+    "heroFront": "assets/img/hero-front.webp",
+    "heroCaption": "On the start line at Lusail International Circuit, Shell Eco-marathon Qatar 2025",
     "portrait": "assets/img/portrait.jpg",
-    "summary": "Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, quality, supply chain and maintenance. Led a 10-member team through 150+ process analyses across four MOHM factories and presented the results to the CEO. Headed mechanical R&D for the Cairo University Eco-Racing Team, 4th in its category at Shell Eco-marathon Qatar 2026. Strong in Lean, PFMEA, SolidWorks and production simulation."
+    "summary": "Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, quality, supply chain and maintenance. Led a 10-member team through 150+ process analyses across four MOHM factories and presented the results to the CEO. Headed mechanical R&D for the Cairo University Eco-Racing Team, 4th in its category at Shell Eco-marathon Qatar 2026. Strong in Lean, PFMEA, SolidWorks and production simulation.",
+    "endPhoto": "assets/img/eco-track.jpg"
   },
   "figures": [
     {
@@ -85,12 +87,15 @@ window.CONTENT = {
       "stat": "50+",
       "statLabel": "precision measuring devices researched and costed for quality inspection",
       "images": [
+        "assets/img/mohm-factory.jpg",
+        "assets/img/mohm-award.jpg",
+        "assets/img/mohm-present.jpg",
+        "assets/img/mohm-ceo.jpg",
         "assets/img/mohm-team.jpg"
       ],
-      "caption": "Closing presentation with the CEO and the team",
-      "focus": "14% 50%",
-      "fit": "cover",
-      "thumbs": "cover"
+      "caption": "With the team in the upholstery factory, then presenting the results and receiving the award",
+      "color": "#f4c63d",
+      "layout": "wall"
     },
     {
       "title": "Racing on as little fuel as possible",
@@ -109,18 +114,18 @@ window.CONTENT = {
         "Built the mechanical R&D team from zero and led vehicle research, design and carbon footprint work.",
         "Led the 12-member Technical Innovation Award entry in 2025 and ran workshop safety and 5S."
       ],
-      "result": "4th in Urban Concept Internal Combustion Engine at Qatar 2026 with 95.48 km/l, and Best Mechanical Team after four months.",
-      "stat": "",
-      "statLabel": "",
+      "result": "4th place in Urban Concept Internal Combustion Engine at Qatar 2026, and Best Mechanical Team after four months.",
+      "stat": "95.48 km/l",
+      "statLabel": "fuel economy on the Shell Eco-marathon 2026 results certificate",
       "images": [
+        "assets/img/eco-run.mp4",
+        "assets/img/eco-car-lift.jpg",
         "assets/img/eco-cars.jpg",
-        "assets/img/cad-urban.jpg",
-        "assets/img/eco-team-2026.jpg"
+        "assets/img/eco-2026.jpg"
       ],
-      "caption": "With both cars in Qatar, 2025. Below: Urban car CAD, and the team passing technical inspection in 2026",
-      "fit": "cover",
-      "thumbs": "cover",
-      "focus": "50% 60%"
+      "caption": "Our Urban Concept car on the track and on the lift in 2025, both cars after technical inspection, and the 2026 team",
+      "color": "#2341ad",
+      "layout": "wall"
     },
     {
       "title": "A factory for a cooling laptop stand",
@@ -139,17 +144,18 @@ window.CONTENT = {
         "Worked out make-or-buy, routing and capacity for 600 stands a day at a 90-second takt.",
         "Compared layouts from CRAFT, MCRAFT, MULTIPLE and graph-based methods, then built the final one in 3D."
       ],
-      "result": "The plant fits with no new construction and needs 19% less material-handling effort than our first layout.",
-      "stat": "",
-      "statLabel": "",
+      "result": "The whole plant fits in the existing building, with no new construction.",
+      "stat": "19%",
+      "statLabel": "less material-handling effort than our first layout",
       "images": [
+        "assets/img/fcs-stand.webp",
+        "assets/img/fcs-poses.webp",
         "assets/img/fcs-plant.jpg",
-        "assets/img/fcs-stand.jpg",
-        "assets/img/fcs-exploded.jpg"
+        "assets/img/fcs-drawing.jpg"
       ],
-      "caption": "Final plant layout. Below: the stand, assembled and exploded",
-      "fit": "cover",
-      "thumbs": "contain"
+      "caption": "The stand, how it folds, the plant that makes it, and one of the 12 drawing sheets",
+      "color": "#bdb2f2",
+      "layout": "side"
     },
     {
       "title": "A 12-month supply plan for a product switch",
@@ -169,14 +175,15 @@ window.CONTENT = {
         "Stress-tested 59 strategies against 4,000 demand scenarios each."
       ],
       "result": "99.9% expected fill rate with no overflow storage: the plan peaks at 1,133 of 1,200 pallets.",
-      "stat": "16",
-      "statLabel": "plans met the service target. Ours was the cheapest of them, at $1.359M",
+      "stat": "$1.359M",
+      "statLabel": "12-month cost, the cheapest of the 16 plans that met the service target",
       "images": [
         "assets/img/png-summit.jpg"
       ],
       "caption": "P&G Winter Internship Summit 2026",
-      "fit": "cover",
-      "thumbs": "cover"
+      "color": "#171c52",
+      "layout": "side",
+      "focus": "70% 40%"
     },
     {
       "title": "A test rig that shows when plastic gears fail",
@@ -195,17 +202,18 @@ window.CONTENT = {
         "It records speed, vibration and gear temperature through LabVIEW, a DAQ and Arduino.",
         "A Taguchi test plan covers wear, heat and fatigue life."
       ],
-      "result": "A working prototype. Design for manufacture cut its weight by 59.65% and its manufacturing cost from 25,000 to 6,885 EGP.",
-      "stat": "",
-      "statLabel": "",
+      "result": "A working prototype. Design for manufacture cut its manufacturing cost from 25,000 to 6,885 EGP.",
+      "stat": "59.65%",
+      "statLabel": "less weight after design for manufacture",
       "images": [
+        "assets/img/rig-built.jpg",
         "assets/img/rig-cad.jpg",
-        "assets/img/rig-real.jpg",
-        "assets/img/rig-shaft.jpg"
+        "assets/img/rig-defence.jpg",
+        "assets/img/rig-team.jpg"
       ],
-      "caption": "CAD model. Below: the built rig and its shaft assembly",
-      "fit": "contain",
-      "thumbs": "cover"
+      "caption": "The rig we built, its CAD model, and the project defence at Cairo University",
+      "color": "#c8d5df",
+      "layout": "wall"
     },
     {
       "title": "Simulating a battery production line",
@@ -223,17 +231,18 @@ window.CONTENT = {
         "Modelled a lead-acid battery line in AnyLogic, from lead rolls to charging.",
         "Compared OptQuest with a genetic algorithm on mean and worst-case cycle time."
       ],
-      "result": "3rd place at the forum. OptQuest reached the best mean cycle time, 1,188 seconds.",
-      "stat": "",
-      "statLabel": "",
+      "result": "3rd place at the forum. OptQuest reached the best mean cycle time.",
+      "stat": "1,188 s",
+      "statLabel": "best mean cycle time for the whole line",
       "images": [
         "assets/img/sim-line.jpg",
-        "assets/img/sim-award.jpg",
-        "assets/img/sim-trophy.jpg"
+        "assets/img/sim-me.jpg",
+        "assets/img/sim-trophy.jpg",
+        "assets/img/sim-team.jpg"
       ],
-      "caption": "The 3D line model. Below: the certificate and the 3rd place trophy, Cairo University",
-      "fit": "cover",
-      "thumbs": "cover"
+      "caption": "The 3D line model, the poster session, and the 3rd place trophy with the team",
+      "color": "#1c5a4e",
+      "layout": "side"
     },
     {
       "title": "A plant for 310,000 folding chairs and tables",
@@ -250,20 +259,24 @@ window.CONTENT = {
         "Wrote routing sheets, process charts and make-or-buy analyses for all six product lines.",
         "Sized machines and labour from takt time and scrap rates, and arranged five zones from receiving to shipping."
       ],
-      "result": "A hybrid layout for 310,000 units a year, checked in 3D and in an Excel cost model.",
-      "stat": "",
-      "statLabel": "",
+      "result": "A hybrid layout checked in 3D and in an Excel cost model.",
+      "stat": "310,000",
+      "statLabel": "chairs and tables a year from one plant",
       "images": [
-        "assets/img/furniture-plan.jpg",
         "assets/img/furniture-inside.jpg",
-        "assets/img/furniture-drills.jpg"
+        "assets/img/furniture-drills.jpg",
+        "assets/img/furniture-plan.jpg"
       ],
-      "caption": "Floor plan. Below: the assembly hall and drilling stations in 3D",
-      "fit": "contain",
-      "thumbs": "cover"
+      "caption": "The assembly hall, the drilling stations and the floor plan",
+      "color": "#cc3a2b",
+      "layout": "wall"
     }
   ],
   "cad": [
+    {
+      "title": "Urban Concept eco-racer",
+      "image": "assets/img/cad-urban.jpg"
+    },
     {
       "title": "Overhead crane hoist with gearbox",
       "image": "assets/img/cad-crane.jpg"
@@ -296,6 +309,9 @@ window.CONTENT = {
       "org": "MOHM Office Furniture",
       "place": "Qalyubia",
       "date": "Oct 2026 – Present",
+      "image": "assets/img/mohm-award.jpg",
+      "focus": "50% 20%",
+      "caption": "MOHM, 2026",
       "points": [
         "Designed and fabricated 5S storage racks that standardise tool access on the shop floor.",
         "Wrote illustrated assembly manuals for workstations and customers.",
@@ -307,6 +323,9 @@ window.CONTENT = {
       "org": "MOHM Office Furniture",
       "place": "Qalyubia",
       "date": "Jul 2026 – Sep 2026",
+      "image": "assets/img/mohm-present.jpg",
+      "focus": "50% 20%",
+      "caption": "Presenting at MOHM, 2026",
       "points": [
         "Led 10 people across four factories to analyse 150+ processes for four high-runner products, and presented the results to the CEO.",
         "Developed process flow diagrams, PFMEAs and quality control plans, with new quality gates and CAPA based on experiments and root cause analysis.",
@@ -318,6 +337,9 @@ window.CONTENT = {
       "org": "Cairo University Eco-Racing Team",
       "place": "Giza",
       "date": "Jul 2025 – Apr 2026",
+      "image": "assets/img/eco-2026-card.jpg",
+      "focus": "40% 20%",
+      "caption": "Shell Eco-marathon Qatar, 2026",
       "points": [
         "Built the mechanical R&D team from zero and led it to Best Mechanical Team after four months.",
         "Led vehicle research, design and carbon footprint work, and ran workshop safety and 5S.",
@@ -329,6 +351,9 @@ window.CONTENT = {
       "org": "Breadfast",
       "place": "New Cairo",
       "date": "Jul 2025 – Aug 2025",
+      "image": "assets/img/x-breadfast.jpg",
+      "focus": "50% 35%",
+      "caption": "Breadfast, 2025",
       "points": [
         "Optimised reorder points and min-max levels in Excel and Power BI, for a projected 15% fewer stockouts.",
         "Ran time studies on picking routes and fixed slotting problems to improve order accuracy."
@@ -339,6 +364,9 @@ window.CONTENT = {
       "org": "Enppi",
       "place": "Cairo",
       "date": "Aug 2025",
+      "image": "assets/img/x-enppi.jpg",
+      "focus": "50% 50%",
+      "caption": "Enppi summer training, 2025",
       "points": [
         "Trained in HVAC, piping, pressure vessels and rotating machinery at an EPC contractor."
       ]
@@ -348,6 +376,9 @@ window.CONTENT = {
       "org": "Cairo University Eco-Racing Team",
       "place": "Giza",
       "date": "Sep 2024 – Jun 2025",
+      "image": "assets/img/eco-workshop.jpg",
+      "focus": "48% 40%",
+      "caption": "In the paddock at Lusail, 2025",
       "points": [
         "Co-engineered a full carbon-fibre body and chassis with SolidWorks and Ansys.",
         "Led the 12-member Technical Innovation Award entry at Shell Eco-marathon Qatar 2025."
@@ -358,6 +389,9 @@ window.CONTENT = {
       "org": "Komatsu",
       "place": "Giza",
       "date": "Sep 2024",
+      "image": "",
+      "focus": "",
+      "caption": "",
       "points": [
         "Inspected, dismantled and assembled hydraulic pumps, control valves and lifting cylinders."
       ]
@@ -367,6 +401,9 @@ window.CONTENT = {
       "org": "Suez Oil Processing Company",
       "place": "Suez",
       "date": "Aug 2024",
+      "image": "assets/img/x-suez.jpg",
+      "focus": "50% 45%",
+      "caption": "Suez, 2024",
       "points": [
         "Worked on heat exchangers, valves and piping, with safety procedures and materials testing."
       ]
@@ -376,6 +413,9 @@ window.CONTENT = {
       "org": "Union Powder Coatings",
       "place": "10th of Ramadan City",
       "date": "Jul 2024 – Aug 2024",
+      "image": "assets/img/x-union2.jpg",
+      "focus": "80% 40%",
+      "caption": "Presenting at Union Powder Coatings, 2024",
       "points": [
         "Redesigned the plant layout with Lean, 5S and spaghetti diagrams in SolidWorks and Visio, for 30% higher productivity.",
         "Cut non-value-added movement by about 40% using PDCA and motion study."
@@ -386,9 +426,58 @@ window.CONTENT = {
       "org": "Renault",
       "place": "Giza",
       "date": "Jun 2024 – Jul 2024",
+      "image": "assets/img/x-renault.jpg",
+      "focus": "35% 40%",
+      "caption": "Renault workshop, 2024",
       "points": [
         "Overhauled engines and serviced transmissions, steering and suspension."
       ]
+    }
+  ],
+  "moments": [
+    {
+      "title": "The teams of Shell Eco-marathon Qatar 2025",
+      "image": "assets/img/eco-world.jpg"
+    },
+    {
+      "title": "Engine overhaul at Renault, 2024",
+      "image": "assets/img/m-engine.jpg"
+    },
+    {
+      "title": "Shell NXplorers Pro, 2025",
+      "image": "assets/img/m-nxplorers.jpg"
+    },
+    {
+      "title": "Al Madina Steel, 2024",
+      "image": "assets/img/m-steel.jpg"
+    },
+    {
+      "title": "Ready to run at Lusail, 2025",
+      "image": "assets/img/eco-car-kerb.jpg"
+    },
+    {
+      "title": "Volunteering at the Egyptian Food Bank, 2025",
+      "image": "assets/img/m-foodbank.jpg"
+    },
+    {
+      "title": "Hot billets at Al Madina Steel, 2024",
+      "image": "assets/img/m-billet.jpg"
+    },
+    {
+      "title": "With the Eco-Racing Team",
+      "image": "assets/img/eco-team24.jpg"
+    },
+    {
+      "title": "Renault Egypt, 2024",
+      "image": "assets/img/m-renault.jpg"
+    },
+    {
+      "title": "On the grid with the team, 2025",
+      "image": "assets/img/eco-team.jpg"
+    },
+    {
+      "title": "Doha, 2025",
+      "image": "assets/img/m-doha.jpg"
     }
   ],
   "education": [
@@ -457,32 +546,38 @@ window.CONTENT = {
     {
       "title": "Shell Eco-marathon 2026, certificate of results",
       "org": "Shell",
-      "date": "Jan 2026"
+      "date": "Jan 2026",
+      "image": "assets/img/cert-shell.jpg"
     },
     {
       "title": "Shell NXplorers Pro",
       "org": "Shell",
-      "date": "Sep 2025"
+      "date": "Sep 2025",
+      "image": "assets/img/cert-nxplorers.jpg"
     },
     {
       "title": "SAP S/4HANA and enterprise ERP",
       "org": "SAP Learning Journey",
-      "date": "Jun 2025"
+      "date": "Jun 2025",
+      "image": ""
     },
     {
       "title": "Composite Materials Overview for Engineers",
       "org": "University of Washington",
-      "date": "Sep 2024"
+      "date": "Sep 2024",
+      "image": ""
     },
     {
       "title": "Certificate of Excellence, AAKRUTI Global design contest",
       "org": "Dassault Systèmes SOLIDWORKS",
-      "date": "2024"
+      "date": "2024",
+      "image": "assets/img/cert-aakruti.jpg"
     },
     {
       "title": "Hydraulic and pneumatic systems workshop",
       "org": "Pascal Academy",
-      "date": "Mar 2024"
+      "date": "Mar 2024",
+      "image": "assets/img/cert-hydraulics.jpg"
     }
   ],
   "volunteering": [
