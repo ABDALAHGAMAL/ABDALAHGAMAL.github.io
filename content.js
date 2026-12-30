@@ -60,7 +60,7 @@ window.CONTENT = {
     },
     {
       "title": "Mechanical design",
-      "proof": "Designed and manufactured three racks for a working factory. Co-engineered a carbon-fibre race car body and chassis in SolidWorks and Ansys.",
+      "proof": "Co-engineered a carbon-fibre race car body and chassis, plus hoists, a screw jack and a trommel screen, in SolidWorks and Ansys.",
       "tag": "Mechanical design"
     }
   ],
@@ -96,41 +96,6 @@ window.CONTENT = {
       "caption": "With the team in the upholstery factory, then presenting the results and receiving the award",
       "color": "#c20e2e",
       "accent": "",
-      "logo": "",
-      "logoCard": "",
-      "logoName": "",
-      "logoNote": "",
-      "layout": "wall"
-    },
-    {
-      "title": "Racks that give every wheel its place",
-      "cvTitle": "Mobile 5S storage racks, designed and manufactured",
-      "org": "MOHM Office Furniture",
-      "date": "2026",
-      "role": "Continuous improvement engineer, part-time",
-      "tools": "5S, design for manufacture, metal fabrication",
-      "tags": [
-        "Continuous improvement",
-        "Mechanical design"
-      ],
-      "problem": "Heavy abrasive wheels, discs and tools need a fixed place on the shop floor, so everyone knows where they are and nobody loses time looking for them.",
-      "work": [
-        "Wheel tower: a narrow mobile cabinet with red shelves that swing out from one post, so each level can be reached on its own.",
-        "Workbench with a two-level wheel rack: curved dividers keep every wheel upright, right above the work surface.",
-        "Mobile shelf unit: three shelves on lockable castors, so storage can move to where the work is."
-      ],
-      "result": "I took all three from design through manufacturing to the finished rack.",
-      "stat": "3",
-      "statLabel": "mobile storage units designed and manufactured for the factory",
-      "images": [
-        "assets/img/rack-line.jpg",
-        "assets/img/rack-bench.jpg",
-        "assets/img/rack-tower.jpg",
-        "assets/img/rack-shelf.jpg"
-      ],
-      "caption": "The three finished units, and the same racks in the workshop",
-      "color": "#e6e9ec",
-      "accent": "#c20e2e",
       "logo": "",
       "logoCard": "",
       "logoName": "",
@@ -387,9 +352,10 @@ window.CONTENT = {
       "logoCard": "",
       "place": "Qalyubia",
       "date": "Oct 2026 – Present",
-      "image": "assets/img/rack-bench.jpg",
-      "focus": "50% 30%",
-      "caption": "Workbench and wheel rack I designed and manufactured, MOHM, 2026",
+      "image": "",
+      "focus": "",
+      "caption": "The three racks I designed and manufactured at MOHM, 2026",
+      "smallPhoto": "assets/img/racks.jpg",
       "points": [
         "Designed and manufactured three mobile 5S racks that standardise tool access: a wheel tower, a workbench with a wheel rack and a shelf unit.",
         "Wrote illustrated assembly manuals for workstations and customers.",
@@ -407,6 +373,7 @@ window.CONTENT = {
       "image": "assets/img/mohm-present.jpg",
       "focus": "50% 20%",
       "caption": "Presenting at MOHM, 2026",
+      "smallPhoto": "",
       "points": [
         "Led 10 people across four factories to analyse 150+ processes for four high-runner products, and presented the results to the CEO.",
         "Developed process flow diagrams, PFMEAs and quality control plans, with new quality gates and CAPA based on experiments and root cause analysis.",
@@ -424,6 +391,7 @@ window.CONTENT = {
       "image": "assets/img/eco-2026-card.jpg",
       "focus": "40% 20%",
       "caption": "Shell Eco-marathon Qatar, 2026",
+      "smallPhoto": "",
       "points": [
         "Built the mechanical R&D team from zero and led it to Best Mechanical Team after four months.",
         "Led vehicle research, design and carbon footprint work, and ran workshop safety and 5S.",
@@ -441,6 +409,7 @@ window.CONTENT = {
       "image": "assets/img/x-breadfast.jpg",
       "focus": "50% 35%",
       "caption": "Breadfast, 2025",
+      "smallPhoto": "",
       "points": [
         "Optimised reorder points and min-max levels in Excel and Power BI, for a projected 15% fewer stockouts.",
         "Ran time studies on picking routes and fixed slotting problems to improve order accuracy."
@@ -457,6 +426,7 @@ window.CONTENT = {
       "image": "assets/img/x-enppi.jpg",
       "focus": "50% 50%",
       "caption": "Enppi summer training, 2025",
+      "smallPhoto": "",
       "points": [
         "Trained in HVAC, piping, pressure vessels and rotating machinery at an EPC contractor."
       ]
@@ -472,6 +442,7 @@ window.CONTENT = {
       "image": "assets/img/eco-workshop.jpg",
       "focus": "48% 40%",
       "caption": "In the paddock at Lusail, 2025",
+      "smallPhoto": "",
       "points": [
         "Co-engineered a full carbon-fibre body and chassis with SolidWorks and Ansys.",
         "Led the 12-member Technical Innovation Award entry at Shell Eco-marathon Qatar 2025."
@@ -488,6 +459,7 @@ window.CONTENT = {
       "image": "",
       "focus": "",
       "caption": "",
+      "smallPhoto": "",
       "points": [
         "Inspected, dismantled and assembled hydraulic pumps, control valves and lifting cylinders."
       ]
@@ -503,6 +475,7 @@ window.CONTENT = {
       "image": "assets/img/x-suez.jpg",
       "focus": "50% 45%",
       "caption": "Suez, 2024",
+      "smallPhoto": "",
       "points": [
         "Worked on heat exchangers, valves and piping, with safety procedures and materials testing."
       ]
@@ -518,6 +491,7 @@ window.CONTENT = {
       "image": "assets/img/x-union2.jpg",
       "focus": "80% 40%",
       "caption": "Presenting at Union Powder Coatings, 2024",
+      "smallPhoto": "",
       "points": [
         "Redesigned the plant layout with Lean, 5S and spaghetti diagrams in SolidWorks and Visio, for 30% higher productivity.",
         "Cut non-value-added movement by about 40% using PDCA and motion study."
@@ -534,6 +508,7 @@ window.CONTENT = {
       "image": "assets/img/x-renault.jpg",
       "focus": "35% 40%",
       "caption": "Renault workshop, 2024",
+      "smallPhoto": "",
       "points": [
         "Overhauled engines and serviced transmissions, steering and suspension."
       ]
