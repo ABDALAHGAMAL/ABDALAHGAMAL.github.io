@@ -10,7 +10,7 @@ HOW TO UPDATE YOUR WEBSITE, CV AND PORTFOLIO
 
 New photo: copy it into assets/img, then type its path in edit.html, for example assets/img/my-photo.jpg
 New company: put its logo in assets/img and type its path in the Logo field of that job. It then appears
-in every place that shows logos. Its Color field sets the background of that company everywhere.
+in every place that shows logos. A project can carry a logo too (as the P&G one does). Its Color field sets the background of that company everywhere.
 Each project has its own Color and its own list of Images. The page arranges the photos by itself,
 so you can add, remove or reorder them freely.
 The big opening photo (Hero photo) is a portrait with its background removed. remove.bg makes one for free.

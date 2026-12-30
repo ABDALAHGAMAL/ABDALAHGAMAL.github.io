@@ -28,9 +28,12 @@ const mosaic = (items, w, h, get = x => x, tag = () => '') => { const a = items 
   return out.map((r, k) => { const H = any ? (cut[k] ? (free - photos) * hs[k] / pool : hs[k]) : hs[k] * free / photos;
     return `<div class="mr" style="height:${H.toFixed(1)}px">${r.map(i => `<div style="flex:${R[i]} 1 0"><img class="${cut[k] ? 'cut' : ''}" src="${esc(still(get(a[i])))}" alt="">${tag(a[i])}</div>`).join('')}</div>`; }).join(''); };
 // company logos: every logo gets about the same visual weight, whatever its shape. --k in the css sets the size
-const logo = e => e && e.logo ? `<img class="logo${e.logoCard ? ' card' : inkOn(e.color || '#ffffff') === '#1f262d' ? ' blend' : ''}" src="${esc(e.logo)}" alt="${esc(e.org)} logo" style="--s:${Math.sqrt(ratio(e.logo)).toFixed(2)}">` : '';
-const places = () => (C.experience || []).filter((e, i, a) => e.logo && a.findIndex(x => x.logo === e.logo) === i);
-const orgLogo = p => logo((C.experience || []).find(e => e.org === p.org));
+const logo = e => e && e.logo ? `<img class="logo${e.logoCard ? ' card' : inkOn(e.color || '#ffffff') === '#1f262d' ? ' blend' : ''}" src="${esc(e.logo)}" alt="${esc(e.logoName || e.org)} logo" style="--s:${Math.sqrt(ratio(e.logo)).toFixed(2)}">` : '';
+// everyone in the logo wall: employers and teams, then projects that carry a logo (third place on), then universities
+const places = () => { const a = (C.experience || []).filter((e, i, a) => e.logo && a.findIndex(x => x.logo === e.logo) === i).map(e => ({ ...e, name: e.org, when: span(e) }));
+  a.splice(2, 0, ...(C.projects || []).filter(p => p.logo).map(p => ({ ...p, name: p.logoName || p.org, when: p.logoNote || p.date })));
+  return a.concat((C.education || []).filter(e => e.logo).map(e => ({ ...e, name: e.org.split(',')[0], when: e.date }))); };
+const orgLogo = p => logo(p.logo ? p : (C.experience || []).find(e => e.org === p.org));
 const tint = e => `--c:${esc(e.color || '#ffffff')};--k:${inkOn(e.color || '#ffffff')}${e.accent ? `;--a:${esc(e.accent)}` : ''}`;
 // first to last month at one company, when there was more than one role there
 const span = o => { const a = C.experience.filter(e => e.logo === o.logo).map(e => e.date.split(' – ')); return a.length > 1 ? a[a.length - 1][0] + ' – ' + a[0][a[0].length - 1] : o.date; };

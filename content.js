@@ -96,6 +96,10 @@ window.CONTENT = {
       "caption": "With the team in the upholstery factory, then presenting the results and receiving the award",
       "color": "#c20e2e",
       "accent": "",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
       "layout": "wall"
     },
     {
@@ -128,6 +132,10 @@ window.CONTENT = {
       "caption": "Our Urban Concept car on the track, me on the start line at Lusail, the car on the lift, both cars after technical inspection, and the 2026 team",
       "color": "#000000",
       "accent": "#dfb862",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
       "layout": "wall"
     },
     {
@@ -161,6 +169,10 @@ window.CONTENT = {
       "caption": "The stand, how it folds, the plant that makes it, and one of the 12 drawing sheets",
       "color": "#bdb2f2",
       "accent": "",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
       "layout": "side"
     },
     {
@@ -190,6 +202,10 @@ window.CONTENT = {
       "caption": "P&G Winter Internship Summit 2026",
       "color": "#003da5",
       "accent": "",
+      "logo": "assets/img/logo-pg.png",
+      "logoCard": "yes",
+      "logoName": "P&G",
+      "logoNote": "Winter Internship Summit case, Nov 2026",
       "layout": "side",
       "focus": "70% 40%"
     },
@@ -222,6 +238,10 @@ window.CONTENT = {
       "caption": "The rig we built, its CAD model, and the project defence at Cairo University",
       "color": "#c8d5df",
       "accent": "",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
       "layout": "wall"
     },
     {
@@ -253,6 +273,10 @@ window.CONTENT = {
       "caption": "The 3D line model, the poster session, and the 3rd place trophy with the team",
       "color": "#1c5a4e",
       "accent": "",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
       "layout": "side"
     },
     {
@@ -281,6 +305,10 @@ window.CONTENT = {
       "caption": "The assembly hall, the drilling stations and the floor plan",
       "color": "#f2b632",
       "accent": "",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
       "layout": "wall"
     }
   ],
