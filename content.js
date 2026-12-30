@@ -13,9 +13,8 @@ window.CONTENT = {
     "phone": "",
     "linkedin": "https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218",
     "website": "https://abdalahgamal.github.io",
-    "heroPhoto": "assets/img/hero.jpg",
-    "heroFront": "assets/img/hero-front.webp",
-    "heroCaption": "On the start line at Lusail International Circuit, Shell Eco-marathon Qatar 2025",
+    "heroPhoto": "assets/img/me.webp",
+    "heroCaption": "Portrait of Abdullah Gamal Elgebaly",
     "portrait": "assets/img/portrait.jpg",
     "summary": "Mechanical Design and Production Engineering student at Cairo University (class of 2027) with industry experience in continuous improvement, quality, supply chain and maintenance. Led a 10-member team through 150+ process analyses across four MOHM factories and presented the results to the CEO. Headed mechanical R&D for the Cairo University Eco-Racing Team, 4th in its category at Shell Eco-marathon Qatar 2026. Strong in Lean, PFMEA, SolidWorks and production simulation.",
     "endPhoto": "assets/img/eco-track.jpg"
@@ -94,7 +93,8 @@ window.CONTENT = {
         "assets/img/mohm-team.jpg"
       ],
       "caption": "With the team in the upholstery factory, then presenting the results and receiving the award",
-      "color": "#f4c63d",
+      "color": "#c20e2e",
+      "accent": "",
       "layout": "wall"
     },
     {
@@ -119,12 +119,14 @@ window.CONTENT = {
       "statLabel": "fuel economy on the Shell Eco-marathon 2026 results certificate",
       "images": [
         "assets/img/eco-run.mp4",
+        "assets/img/hero.jpg",
         "assets/img/eco-car-lift.jpg",
         "assets/img/eco-cars.jpg",
         "assets/img/eco-2026.jpg"
       ],
-      "caption": "Our Urban Concept car on the track and on the lift in 2025, both cars after technical inspection, and the 2026 team",
-      "color": "#2341ad",
+      "caption": "Our Urban Concept car on the track, me on the start line at Lusail, the car on the lift, both cars after technical inspection, and the 2026 team",
+      "color": "#000000",
+      "accent": "#dfb862",
       "layout": "wall"
     },
     {
@@ -155,6 +157,7 @@ window.CONTENT = {
       ],
       "caption": "The stand, how it folds, the plant that makes it, and one of the 12 drawing sheets",
       "color": "#bdb2f2",
+      "accent": "",
       "layout": "side"
     },
     {
@@ -181,7 +184,8 @@ window.CONTENT = {
         "assets/img/png-summit.jpg"
       ],
       "caption": "P&G Winter Internship Summit 2026",
-      "color": "#171c52",
+      "color": "#003da5",
+      "accent": "",
       "layout": "side",
       "focus": "70% 40%"
     },
@@ -213,6 +217,7 @@ window.CONTENT = {
       ],
       "caption": "The rig we built, its CAD model, and the project defence at Cairo University",
       "color": "#c8d5df",
+      "accent": "",
       "layout": "wall"
     },
     {
@@ -242,6 +247,7 @@ window.CONTENT = {
       ],
       "caption": "The 3D line model, the poster session, and the 3rd place trophy with the team",
       "color": "#1c5a4e",
+      "accent": "",
       "layout": "side"
     },
     {
@@ -268,7 +274,8 @@ window.CONTENT = {
         "assets/img/furniture-plan.jpg"
       ],
       "caption": "The assembly hall, the drilling stations and the floor plan",
-      "color": "#cc3a2b",
+      "color": "#f2b632",
+      "accent": "",
       "layout": "wall"
     }
   ],
@@ -308,6 +315,8 @@ window.CONTENT = {
       "role": "Continuous Improvement Engineer, part-time",
       "org": "MOHM Office Furniture",
       "logo": "assets/img/logo-mohm.png",
+      "color": "#c20e2e",
+      "logoCard": "",
       "place": "Qalyubia",
       "date": "Oct 2026 – Present",
       "image": "assets/img/mohm-award.jpg",
@@ -323,6 +332,8 @@ window.CONTENT = {
       "role": "Continuous Improvement Intern, team leader",
       "org": "MOHM Office Furniture",
       "logo": "assets/img/logo-mohm.png",
+      "color": "#c20e2e",
+      "logoCard": "",
       "place": "Qalyubia",
       "date": "Jul 2026 – Sep 2026",
       "image": "assets/img/mohm-present.jpg",
@@ -338,6 +349,8 @@ window.CONTENT = {
       "role": "Mechanical R&D Head",
       "org": "Cairo University Eco-Racing Team",
       "logo": "assets/img/logo-cuert.png",
+      "color": "#000000",
+      "logoCard": "",
       "place": "Giza",
       "date": "Jul 2025 – Apr 2026",
       "image": "assets/img/eco-2026-card.jpg",
@@ -353,6 +366,8 @@ window.CONTENT = {
       "role": "Supply Chain Operations Intern",
       "org": "Breadfast",
       "logo": "assets/img/logo-breadfast.png",
+      "color": "#a52489",
+      "logoCard": "",
       "place": "New Cairo",
       "date": "Jul 2025 – Aug 2025",
       "image": "assets/img/x-breadfast.jpg",
@@ -367,6 +382,8 @@ window.CONTENT = {
       "role": "Mechanical Design Trainee",
       "org": "Enppi",
       "logo": "assets/img/logo-enppi.png",
+      "color": "#e9edf2",
+      "logoCard": "",
       "place": "Cairo",
       "date": "Aug 2025",
       "image": "assets/img/x-enppi.jpg",
@@ -380,6 +397,8 @@ window.CONTENT = {
       "role": "Body & Chassis and Logistics Member",
       "org": "Cairo University Eco-Racing Team",
       "logo": "assets/img/logo-cuert.png",
+      "color": "#000000",
+      "logoCard": "",
       "place": "Giza",
       "date": "Sep 2024 – Jun 2025",
       "image": "assets/img/eco-workshop.jpg",
@@ -394,6 +413,8 @@ window.CONTENT = {
       "role": "Maintenance Trainee",
       "org": "Komatsu",
       "logo": "assets/img/logo-komatsu.png",
+      "color": "#140a9a",
+      "logoCard": "yes",
       "place": "Giza",
       "date": "Sep 2024",
       "image": "",
@@ -407,6 +428,8 @@ window.CONTENT = {
       "role": "Engineering Trainee",
       "org": "Suez Oil Processing Company",
       "logo": "assets/img/logo-suez.png",
+      "color": "#d3202b",
+      "logoCard": "yes",
       "place": "Suez",
       "date": "Aug 2024",
       "image": "assets/img/x-suez.jpg",
@@ -420,6 +443,8 @@ window.CONTENT = {
       "role": "Continuous Improvement Intern",
       "org": "Union Powder Coatings",
       "logo": "assets/img/logo-union.png",
+      "color": "#005fae",
+      "logoCard": "yes",
       "place": "10th of Ramadan City",
       "date": "Jul 2024 – Aug 2024",
       "image": "assets/img/x-union2.jpg",
@@ -434,6 +459,8 @@ window.CONTENT = {
       "role": "Maintenance Trainee",
       "org": "Renault",
       "logo": "assets/img/logo-renault.png",
+      "color": "#ffdd2e",
+      "logoCard": "",
       "place": "Giza",
       "date": "Jun 2024 – Jul 2024",
       "image": "assets/img/x-renault.jpg",
@@ -495,7 +522,9 @@ window.CONTENT = {
       "title": "B.Sc. Mechanical Design and Production Engineering",
       "org": "Cairo University, Faculty of Engineering",
       "date": "Class of 2027",
-      "logo": "assets/img/logo-cairo.png"
+      "logo": "assets/img/logo-cairo.png",
+      "color": "#1f7a3d",
+      "logoCard": "yes"
     }
   ],
   "skills": [

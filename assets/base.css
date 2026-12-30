@@ -11,3 +11,4 @@ h1,h2,h3,.num{font-family:var(--head);font-weight:800;line-height:.92;margin:0;t
 p,ul,figure{margin:0}p,li{text-wrap:pretty}.nw{white-space:nowrap}img,video{display:block;max-width:100%}a{color:inherit}
 ul{list-style:none;padding:0}li{position:relative;padding-left:1.1em}li::before{content:"";position:absolute;left:0;top:.72em;width:.55em;height:2px;background:currentColor}
 .logo{width:min(100%,calc(var(--k,60px)*var(--s)));height:auto;flex:none}
+.logo.card{background:#fff;padding:9px 11px;border-radius:5px}.logo.blend{mix-blend-mode:multiply}
