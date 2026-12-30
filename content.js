@@ -307,6 +307,7 @@ window.CONTENT = {
     {
       "role": "Continuous Improvement Engineer, part-time",
       "org": "MOHM Office Furniture",
+      "logo": "assets/img/logo-mohm.png",
       "place": "Qalyubia",
       "date": "Oct 2026 – Present",
       "image": "assets/img/mohm-award.jpg",
@@ -321,6 +322,7 @@ window.CONTENT = {
     {
       "role": "Continuous Improvement Intern, team leader",
       "org": "MOHM Office Furniture",
+      "logo": "assets/img/logo-mohm.png",
       "place": "Qalyubia",
       "date": "Jul 2026 – Sep 2026",
       "image": "assets/img/mohm-present.jpg",
@@ -335,6 +337,7 @@ window.CONTENT = {
     {
       "role": "Mechanical R&D Head",
       "org": "Cairo University Eco-Racing Team",
+      "logo": "assets/img/logo-cuert.png",
       "place": "Giza",
       "date": "Jul 2025 – Apr 2026",
       "image": "assets/img/eco-2026-card.jpg",
@@ -349,6 +352,7 @@ window.CONTENT = {
     {
       "role": "Supply Chain Operations Intern",
       "org": "Breadfast",
+      "logo": "assets/img/logo-breadfast.png",
       "place": "New Cairo",
       "date": "Jul 2025 – Aug 2025",
       "image": "assets/img/x-breadfast.jpg",
@@ -362,6 +366,7 @@ window.CONTENT = {
     {
       "role": "Mechanical Design Trainee",
       "org": "Enppi",
+      "logo": "assets/img/logo-enppi.png",
       "place": "Cairo",
       "date": "Aug 2025",
       "image": "assets/img/x-enppi.jpg",
@@ -374,6 +379,7 @@ window.CONTENT = {
     {
       "role": "Body & Chassis and Logistics Member",
       "org": "Cairo University Eco-Racing Team",
+      "logo": "assets/img/logo-cuert.png",
       "place": "Giza",
       "date": "Sep 2024 – Jun 2025",
       "image": "assets/img/eco-workshop.jpg",
@@ -387,6 +393,7 @@ window.CONTENT = {
     {
       "role": "Maintenance Trainee",
       "org": "Komatsu",
+      "logo": "assets/img/logo-komatsu.png",
       "place": "Giza",
       "date": "Sep 2024",
       "image": "",
@@ -399,6 +406,7 @@ window.CONTENT = {
     {
       "role": "Engineering Trainee",
       "org": "Suez Oil Processing Company",
+      "logo": "assets/img/logo-suez.png",
       "place": "Suez",
       "date": "Aug 2024",
       "image": "assets/img/x-suez.jpg",
@@ -411,6 +419,7 @@ window.CONTENT = {
     {
       "role": "Continuous Improvement Intern",
       "org": "Union Powder Coatings",
+      "logo": "assets/img/logo-union.png",
       "place": "10th of Ramadan City",
       "date": "Jul 2024 – Aug 2024",
       "image": "assets/img/x-union2.jpg",
@@ -424,6 +433,7 @@ window.CONTENT = {
     {
       "role": "Maintenance Trainee",
       "org": "Renault",
+      "logo": "assets/img/logo-renault.png",
       "place": "Giza",
       "date": "Jun 2024 – Jul 2024",
       "image": "assets/img/x-renault.jpg",
@@ -484,7 +494,8 @@ window.CONTENT = {
     {
       "title": "B.Sc. Mechanical Design and Production Engineering",
       "org": "Cairo University, Faculty of Engineering",
-      "date": "Class of 2027"
+      "date": "Class of 2027",
+      "logo": "assets/img/logo-cairo.png"
     }
   ],
   "skills": [

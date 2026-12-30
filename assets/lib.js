@@ -27,3 +27,7 @@ const mosaic = (items, w, h, get = x => x, tag = () => '') => { const a = items 
   const { out, cut, hs, free, photos } = best, any = cut.some(Boolean), pool = hs.reduce((s, x, i) => cut[i] ? s + x : s, 0);
   return out.map((r, k) => { const H = any ? (cut[k] ? (free - photos) * hs[k] / pool : hs[k]) : hs[k] * free / photos;
     return `<div class="mr" style="height:${H.toFixed(1)}px">${r.map(i => `<div style="flex:${R[i]} 1 0"><img class="${cut[k] ? 'cut' : ''}" src="${esc(still(get(a[i])))}" alt="">${tag(a[i])}</div>`).join('')}</div>`; }).join(''); };
+// company logos: every logo gets about the same visual weight, whatever its shape. --k in the css sets the size
+const logo = e => e && e.logo ? `<img class="logo" src="${esc(e.logo)}" alt="${esc(e.org)} logo" style="--s:${Math.sqrt(ratio(e.logo)).toFixed(2)}">` : '';
+const places = () => (C.experience || []).filter((e, i, a) => e.logo && a.findIndex(x => x.logo === e.logo) === i);
+const orgLogo = p => logo((C.experience || []).find(e => e.org === p.org));

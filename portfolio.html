@@ -15,12 +15,17 @@ h2{font-size:84px}h4{font:700 22px/1 var(--head);margin:0 0 9px}.meta b{display:
 .slots{display:grid;grid-template-columns:repeat(4,1fr);gap:38px;margin-top:54px}.slot{border-top:7px solid #fff;padding:20px 0 0 22px;position:relative}.slot::before,.slot::after{content:"";position:absolute;top:0;width:7px;height:32px;background:#fff}.slot::before{left:0}.slot::after{right:0}
 .slot:nth-child(even){transform:translateY(38px)}.slot .num{font-size:112px}.slot p{margin-top:10px;font-size:17px}
 .job{background:var(--c);color:var(--k)}.stat .num{font-size:92px;line-height:.86;white-space:nowrap}.wall .stat .long{font-size:66px}.stat p{font-weight:600;font-size:17px;line-height:1.35;margin-top:8px}
-.wall .cols{position:absolute;inset:328px 0 0;padding:32px 54px 0;display:grid;grid-template-columns:400px 1fr 270px;gap:44px}.wall h2{font-size:60px}.wall .meta{margin:14px 0 12px}.wall .cols{font-size:16px}.res{margin-top:12px}
+.wall .cols{position:absolute;inset:328px 0 0;padding:32px 54px 0;display:grid;grid-template-columns:400px 1fr 270px;gap:44px}.wall h2{font-size:60px}.wall .by{margin:14px 0 12px}.wall .cols{font-size:16px}.res{margin-top:12px}
+.by{display:flex;gap:14px;align-items:center}.by .logo{--k:46px}
 .side .im{position:absolute;top:0;left:0;width:660px}.side .tx{position:absolute;inset:0 0 0 660px;padding:0 54px 0 46px;display:flex;flex-direction:column;justify-content:center;gap:16px;font-size:16px}.side.flip .im{left:620px}.side.flip .tx{inset:0 660px 0 0;padding:0 46px 0 54px}
 .side h2{font-size:64px}.side .stat{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:end}.side .stat p{margin:0 0 4px}.side .stat .num{font-size:76px}.side .res{margin-top:4px;font-weight:600}
 .cad{background:var(--sky);padding:46px 54px}.cad .note{position:absolute;left:54px;top:136px}.cad .g{position:absolute;inset:180px 54px 34px;display:grid;grid-template:1fr 1fr/2fr 1fr 1fr 1fr;gap:18px 22px}.cad .g div{display:flex;flex-direction:column}.cad .g div:first-child{grid-row:1/3}.cad img{width:100%;flex:1;min-height:0;object-fit:contain;mix-blend-mode:multiply}.cad .g p{font:700 21px/1.05 var(--head);margin-top:8px}
-.exp{padding:44px 54px 0}.exp .g{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:22px}.exp .pic{height:310px;width:100%;object-fit:cover;background:var(--blue);color:#fff;font:800 46px/.92 var(--head);display:flex;align-items:end;padding:16px}.exp img.pic{padding:0}
-.exp h3{font-size:25px;line-height:1;margin:14px 0 6px;font-weight:700}.exp .d{font-size:14.5px;line-height:1.35}.exp .d b{display:block}.exp .w{font-size:14.5px;line-height:1.4;margin-top:8px}
+.exp{padding:44px 54px 0}.exp .g{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin-top:22px}.exp .pic{height:272px;width:100%;object-fit:cover;background:var(--blue);color:#fff;font:800 46px/.92 var(--head);display:flex;align-items:end;padding:16px}.exp img.pic{padding:0}.exp .pic.lp{background:#fff;border:1px solid var(--line);align-items:center;justify-content:center}.lp .logo{--k:78px}
+.exp .lo{height:50px;display:flex;align-items:center;margin-top:12px}.exp .lo .logo{--k:36px}
+.exp h3{font-size:25px;line-height:1;margin:10px 0 6px;font-weight:700}.exp .d{font-size:14.5px;line-height:1.35}.exp .d b{display:block}.exp .w{font-size:14.5px;line-height:1.4;margin-top:8px}
+
+.places{padding:44px 54px}.places h2{font-size:72px}.places .g{position:absolute;inset:146px 54px 40px;display:grid;grid-template:1fr 1fr/repeat(4,1fr);gap:20px 34px}.places.five .g{grid-template-columns:repeat(20,1fr);column-gap:0}.places.five .g>div{grid-column:span 4;margin-right:26px}.places.five .g>div:nth-child(n+6):nth-last-child(-n+4){grid-column:span 5}
+.places .g>div{border-top:2px solid var(--ink);display:flex;flex-direction:column;justify-content:space-between;padding:14px 0 4px}.places .l{flex:1;display:flex;align-items:center;justify-content:center}.places .logo{--k:112px}.places p{font-size:15.5px;line-height:1.35}.places b{display:block;font-size:17px}
 .way{background:var(--gantry)}.way h2{position:absolute;left:40px;bottom:44px;width:170px}.way>div:last-child{position:absolute;left:216px;top:0;width:1064px}
 .know{padding:44px 54px}.know .g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 40px;margin-top:24px}.know h2{font-size:64px}.know .g div{border-top:2px solid var(--ink);padding-top:9px;font-size:16px;line-height:1.4}.know h4{margin-bottom:4px}.know .m{position:absolute;left:54px;width:1172px;bottom:40px}.know .m .mr>div{border:1px solid var(--line)}
 .end .bg{position:absolute;width:1280px;height:720px;object-fit:cover;object-position:50% 100%}.end h2{position:absolute;left:54px;top:36px;font-size:190px;color:var(--blue)}.end .band{grid-template-columns:auto 1fr auto;font-size:19px}.end .band a{text-underline-offset:4px}.end .links p+p{margin-top:4px}
@@ -30,19 +35,23 @@ document.title=P.name+' portfolio';
 const web=P.website?`<a class="web" href="${esc(P.website)}">${esc(bare(P.website))}</a>`:'<span></span>';
 const what=p=>/^(Team of|Research)/.test(p.role)?'What we did':'What I did';
 const stat=p=>p.stat?`<div class="stat"><div class="num${p.stat.length>7?' long':''}">${esc(p.stat)}</div><p>${esc(p.statLabel)}</p></div>`:'';
-const meta=p=>`<p class="meta"><b>${esc(p.org)}</b>${esc(p.role)}, <span class="nw">${esc(p.date)}</span></p>`;
+const meta=p=>`<div class="by">${orgLogo(p)}<p class="meta"><b>${esc(p.org)}</b>${esc(p.role)}, <span class="nw">${esc(p.date)}</span></p></div>`;
 let side=0;
 // the wide layout shows as many photos as fit in one row across the page
 const strip=a=>{const o=[];let r=0;for(const s of a||[]){if(o.length&&r+ratio(s)>5.6)break;if(r>=3.2)break;o.push(s);r+=ratio(s)}return o};
 const job=p=>{const col=`--c:${esc(p.color||'#2341ad')};--k:${inkOn(p.color||'#2341ad')}`;
  if(p.layout==='wall'&&(p.images||[]).length>1)return `<div class="s job wall" style="${col}">${mosaic(strip(p.images),1280,328)}<div class="cols"><div><h2>${esc(p.title)}</h2>${meta(p)}</div><div><p style="margin-bottom:16px">${esc(p.problem)}</p><h4>${what(p)}</h4>${list(p.work)}</div><div>${stat(p)}<p class="res">${esc(p.result)}</p></div></div></div>`;
  const one=(p.images||[]).length===1;return `<div class="s job side ${side++%2?'flip':''}" style="${col}"><div class="im">${mosaic(p.images,660,720)}</div><div class="tx"><h2>${esc(p.title)}</h2>${meta(p)}<p>${esc(p.problem)}</p><div><h4>${what(p)}</h4>${list(p.work)}</div>${stat(p)}<p class="res">${esc(p.result)}</p></div></div>`.replace(one&&p.focus?'<img class=""':'\0',`<img style="object-position:${esc(p.focus)}"`)};
-const xp=(a,t)=>`<div class="s exp"><h2>${t}</h2><div class="g">${each(a,e=>`<div>${e.image?`<img class="pic" src="${esc(e.image)}" style="object-position:${esc(e.focus||'50% 30%')}" alt="">`:`<div class="pic">${esc(e.org)}</div>`}<h3>${esc(e.role)}</h3><p class="d"><b>${esc(e.org)}</b>${esc(e.date)}</p><p class="w">${esc(e.points[0])}</p></div>`)}</div></div>`;
+const xp=(a,t)=>`<div class="s exp"><h2>${t}</h2><div class="g">${each(a,e=>`<div>${e.image?`<img class="pic" src="${esc(e.image)}" style="object-position:${esc(e.focus||'50% 30%')}" alt="">`:`<div class="pic${e.logo?' lp':''}">${logo(e)||esc(e.org)}</div>`}${e.logo?`<div class="lo">${e.image?logo(e):''}</div>`:''}<h3>${esc(e.role)}</h3><p class="d"><b>${esc(e.org)}</b>${esc(e.date)}</p><p class="w">${esc(e.points[0])}</p></div>`)}</div></div>`;
+const from=o=>{const a=C.experience.filter(e=>e.logo===o.logo).map(e=>e.date.split(' – '));return a.length>1?a[a.length-1][0]+' – '+a[0][a[0].length-1]:C.experience.find(e=>e.logo===o.logo).date};
+const spots=[...places().map(e=>({...e,when:from(e)})),...C.education.filter(e=>e.logo).map(e=>({...e,when:e.date}))];
+const where=spots.length?`<div class="s places${spots.length>8?' five':''}"><h2>Where I have worked, trained and studied</h2><div class="g">${each(spots,e=>`<div><div class="l">${logo(e)}</div><p><b>${esc(e.org.split(',')[0])}</b>${esc(e.when)}</p></div>`)}</div></div>`:'';
 const X=[];for(let i=0;i<C.experience.length;i+=5)X.push(C.experience.slice(i,i+5));
 const seen=C.certificates.filter(c=>c.image);
 document.getElementById('m').innerHTML=`
 <div class="s cov"><img class="ph" src="${esc(P.heroPhoto)}" alt=""><h1>${each(P.name.split(' '),w=>`<span>${esc(w)}</span>`)}</h1>${P.heroFront?`<img class="front" src="${esc(P.heroFront)}" alt="">`:''}<div class="band"><p class="t">${esc(P.title)}<span>${esc(P.school)}</span></p><div><p>${esc(P.intro)}</p><p class="open">${esc(P.availability)}</p></div>${web}</div></div>
 <div class="s grid"><h2>What I bring to your team</h2><p class="sum">${esc(P.summary)}</p><div class="slots">${each(C.figures,f=>`<div class="slot"><div class="num">${esc(f.value)}</div><p>${esc(f.label)}</p></div>`)}</div></div>
+${where}
 ${each(C.projects,job)}
 <div class="s cad"><h2>Machine design models</h2><p class="note">${esc(C.cadNote)}</p><div class="g">${each(C.cad.slice(0,7),c=>`<div><img src="${esc(c.image)}" alt=""><p>${esc(c.title)}</p></div>`)}</div></div>
 ${X.map((a,i)=>xp(a,i?'Earlier experience':'Experience')).join('')}
