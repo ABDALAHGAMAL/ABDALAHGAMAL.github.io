@@ -38,7 +38,7 @@ const stat=p=>p.stat?`<div class="stat"><div class="num${p.stat.length>7?' long'
 const meta=p=>`<div class="by">${orgLogo(p)}<p class="meta"><b>${esc(p.org)}</b>${esc(p.role)}, <span class="nw">${esc(p.date)}</span></p></div>`;
 let side=0;
 // the wide layout shows as many photos as fit in one row across the page
-const strip=a=>{const o=[];let r=0;for(const s of a||[]){if(o.length&&r+ratio(s)>5.6)break;if(r>=3.2)break;o.push(s);r+=ratio(s)}return o};
+const strip=a=>{const o=[];let r=0;for(const s of a||[]){if(o.length&&r+ratio(s)>5.6)break;if(r>=3.5)break;o.push(s);r+=ratio(s)}return o};
 const job=p=>{const col=tint(p);
  if(p.layout==='wall'&&(p.images||[]).length>1)return `<div class="s job wall" style="${col}">${mosaic(strip(p.images),1280,328)}<div class="cols"><div><h2>${esc(p.title)}</h2>${meta(p)}</div><div><p style="margin-bottom:16px">${esc(p.problem)}</p><h4>${what(p)}</h4>${list(p.work)}</div><div>${stat(p)}<p class="res">${esc(p.result)}</p></div></div></div>`;
  const one=(p.images||[]).length===1;return `<div class="s job side ${side++%2?'flip':''}" style="${col}"><div class="im">${mosaic(p.images,660,720)}</div><div class="tx"><h2>${esc(p.title)}</h2>${meta(p)}<p>${esc(p.problem)}</p><div><h4>${what(p)}</h4>${list(p.work)}</div>${stat(p)}<p class="res">${esc(p.result)}</p></div></div>`.replace(one&&p.focus?'<img class=""':'\0',`<img style="object-position:${esc(p.focus)}"`)};
@@ -56,5 +56,5 @@ ${each(C.projects,job)}
 ${X.map((a,i)=>xp(a,i?'Earlier experience':'Experience')).join('')}
 ${(C.moments||[]).length?`<div class="s way"><h2>Along the way</h2><div>${mosaic(C.moments,1064,720,x=>x.image)}</div></div>`:''}
 <div class="s know"><h2>Skills and education</h2><div class="g">${each(C.skills,s=>`<div><h4>${esc(s.group)}</h4>${esc(s.items.join(', '))}</div>`)}${each(C.education,e=>`<div class="deg">${e.logo?`<img src="${esc(e.logo)}" alt="">`:''}<p><b>${esc(e.title)}</b>${esc(e.org)}, ${esc(e.date)}</p></div>`)}</div>${seen.length?`<div class="m"><p style="margin-bottom:12px"><b>Certificates:</b> ${esc(C.certificates.map(c=>c.title).join(' · '))}</p>${mosaic(seen,1172,264,x=>x.image)}</div>`:''}</div>
-<div class="s end"><img class="bg" src="${esc(P.endPhoto||P.heroPhoto)}" alt=""><h2>Let's talk</h2><div class="band"><p class="t">${esc(P.name)}</p><div class="links"><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p>${P.phone?`<p>${esc(P.phone)}</p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p></div>${web}</div></div>`;
+<div class="s end"><img class="bg" src="${esc(P.endPhoto||P.heroPhoto)}" alt=""><h2>Let's talk</h2><div class="band"><p class="t">${esc(P.name)}</p><div class="links"><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p>${P.phone?`<p><a href="tel:${esc(P.phone.replace(/[^+\d]/g,''))}">${esc(P.phone)}</a></p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p></div>${web}</div></div>`;
 }</script></body></html>

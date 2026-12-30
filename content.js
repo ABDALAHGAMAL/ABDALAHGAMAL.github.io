@@ -10,7 +10,7 @@ window.CONTENT = {
     "availability": "Open to full-time roles and internships from February 2027",
     "location": "Giza, Egypt",
     "email": "abdalah.gamal.elgebaly@gmail.com",
-    "phone": "",
+    "phone": "+20 155 060 6021",
     "linkedin": "https://www.linkedin.com/in/abdullah-gamal-elgebaly-924b22218",
     "website": "https://abdalahgamal.github.io",
     "heroPhoto": "assets/img/me.webp",
@@ -60,7 +60,7 @@ window.CONTENT = {
     },
     {
       "title": "Mechanical design",
-      "proof": "Co-engineered a carbon-fibre race car body and chassis, plus hoists, a screw jack and a trommel screen, in SolidWorks and Ansys.",
+      "proof": "Designed and manufactured three racks for a working factory. Co-engineered a carbon-fibre race car body and chassis in SolidWorks and Ansys.",
       "tag": "Mechanical design"
     }
   ],
@@ -83,7 +83,7 @@ window.CONTENT = {
         "Ran physical experiments and root cause analysis, then set up new quality gates and a CAPA framework.",
         "Researched the market and costed 50+ precision measuring devices to upgrade inspection."
       ],
-      "result": "Presented the outcomes to the CEO and was kept on part-time to build 5S racks, assembly manuals and layouts.",
+      "result": "Presented the outcomes to the CEO and was kept on part-time to develop 5S racks, assembly manuals and layouts.",
       "stat": "50+",
       "statLabel": "precision measuring devices researched and costed for quality inspection",
       "images": [
@@ -96,6 +96,41 @@ window.CONTENT = {
       "caption": "With the team in the upholstery factory, then presenting the results and receiving the award",
       "color": "#c20e2e",
       "accent": "",
+      "logo": "",
+      "logoCard": "",
+      "logoName": "",
+      "logoNote": "",
+      "layout": "wall"
+    },
+    {
+      "title": "Racks that give every wheel its place",
+      "cvTitle": "Mobile 5S storage racks, designed and manufactured",
+      "org": "MOHM Office Furniture",
+      "date": "2026",
+      "role": "Continuous improvement engineer, part-time",
+      "tools": "5S, design for manufacture, metal fabrication",
+      "tags": [
+        "Continuous improvement",
+        "Mechanical design"
+      ],
+      "problem": "Heavy abrasive wheels, discs and tools need a fixed place on the shop floor, so everyone knows where they are and nobody loses time looking for them.",
+      "work": [
+        "Wheel tower: a narrow mobile cabinet with red shelves that swing out from one post, so each level can be reached on its own.",
+        "Workbench with a two-level wheel rack: curved dividers keep every wheel upright, right above the work surface.",
+        "Mobile shelf unit: three shelves on lockable castors, so storage can move to where the work is."
+      ],
+      "result": "I took all three from design through manufacturing to the finished rack.",
+      "stat": "3",
+      "statLabel": "mobile storage units designed and manufactured for the factory",
+      "images": [
+        "assets/img/rack-line.jpg",
+        "assets/img/rack-bench.jpg",
+        "assets/img/rack-tower.jpg",
+        "assets/img/rack-shelf.jpg"
+      ],
+      "caption": "The three finished units, and the same racks in the workshop",
+      "color": "#e6e9ec",
+      "accent": "#c20e2e",
       "logo": "",
       "logoCard": "",
       "logoName": "",
@@ -352,11 +387,11 @@ window.CONTENT = {
       "logoCard": "",
       "place": "Qalyubia",
       "date": "Oct 2026 – Present",
-      "image": "assets/img/mohm-award.jpg",
-      "focus": "50% 20%",
-      "caption": "MOHM, 2026",
+      "image": "assets/img/rack-bench.jpg",
+      "focus": "50% 30%",
+      "caption": "Workbench and wheel rack I designed and manufactured, MOHM, 2026",
       "points": [
-        "Designed and fabricated 5S storage racks that standardise tool access on the shop floor.",
+        "Designed and manufactured three mobile 5S racks that standardise tool access: a wheel tower, a workbench with a wheel rack and a shelf unit.",
         "Wrote illustrated assembly manuals for workstations and customers.",
         "Developed layouts, cleaning maps and sanitation plans across several plant zones."
       ]

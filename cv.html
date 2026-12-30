@@ -15,7 +15,7 @@ li{padding-left:12px}li::before{height:1.3px;width:6px}
 const row=(a,b,d)=>`<div class="r"><div><b>${esc(a)}</b>, ${esc(b)}</div><span>${esc(d)}</span></div>`;
 document.title=P.name+' CV';
 document.getElementById('m').innerHTML=`<div class="top"><div><h1>${esc(P.name)}</h1><p class="t">${esc(P.title)}</p></div>
-<div class="c">${P.website?`<p class="w">Portfolio: <a href="${esc(P.website)}">${esc(bare(P.website))}</a></p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p><p>${[P.location,P.phone].filter(Boolean).map(esc).join(', ')}</p></div></div>
+<div class="c">${P.website?`<p class="w">Portfolio: <a href="${esc(P.website)}">${esc(bare(P.website))}</a></p>`:''}<p><a href="${esc(P.linkedin)}">${esc(bare(P.linkedin))}</a></p><p><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></p><p>${P.phone?`<a href="tel:${esc(P.phone.replace(/[^+\d]/g,''))}">${esc(P.phone)}</a> | `:''}${esc(P.location)}</p></div></div>
 <h2>Summary</h2><p>${esc(P.summary)} ${esc(P.availability)}.</p>
 <h2>Education</h2>${each(C.education,e=>row(e.title,e.org,e.date))}
 <h2>Experience</h2>${each(C.experience,e=>`<div class="i">${row(e.role,e.org+', '+e.place,e.date)}${list(e.points)}</div>`)}

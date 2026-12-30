@@ -106,7 +106,7 @@ footer>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;obj
 footer>div{position:relative;padding:clamp(28px,3.5vw,56px) var(--pad)}
 footer h2{color:var(--blue);font-size:clamp(72px,13vw,220px)}
 footer .mail{display:inline-block;font:700 clamp(27px,4.6vw,72px)/1 var(--head);margin-bottom:24px;overflow-wrap:anywhere;text-decoration-thickness:3px;text-underline-offset:.14em}
-footer p{margin-bottom:22px}
+footer .tel{font-size:clamp(25px,3.2vw,50px);margin-bottom:30px}
 
 dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:var(--sky);color:var(--ink)}dialog[open]{display:flex;flex-direction:column}
 dialog img{flex:1;min-height:0;width:100%;object-fit:contain}dialog .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px var(--pad)}dialog .bar p{margin-right:auto}
